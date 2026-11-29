@@ -651,3 +651,69 @@ document.addEventListener('DOMContentLoaded', () => {
   initSSLCController();
 
 });
+
+/* ============================================================
+   Inline PDF preview: show the paper / notes on the page itself
+   instead of sending visitors away to Google Drive.
+   ============================================================ */
+(function () {
+  function driveId(url) {
+    var m = /drive\.google\.com\/file\/d\/([A-Za-z0-9_-]+)/.exec(url || '');
+    return m ? m[1] : null;
+  }
+
+  function addPreview() {
+    if (document.getElementById('nt-pdf-preview')) return;
+    var btn = document.getElementById('download-qp-btn') || document.getElementById('download-notes-btn');
+    if (!btn) return;
+    var id = driveId(btn.getAttribute('href'));
+    if (!id) return;
+
+    var h1 = document.querySelector('h1');
+    var label = h1 ? h1.textContent.trim() : 'Document';
+    var isNotes = btn.id === 'download-notes-btn';
+
+    var wrap = document.createElement('section');
+    wrap.id = 'nt-pdf-preview';
+    wrap.className = 'pdf-preview';
+    wrap.setAttribute('aria-label', 'Preview');
+
+    var head = document.createElement('div');
+    head.className = 'pdf-preview-head';
+    var h2 = document.createElement('h2');
+    h2.textContent = (isNotes ? 'Read online: ' : 'Preview: ') + label;
+    var tip = document.createElement('p');
+    tip.textContent = isNotes
+      ? 'Scroll inside the box to read the notes. Use the download button above to save a copy.'
+      : 'Scroll inside the box to see the full paper. Use the buttons above to open or print it.';
+    head.appendChild(h2);
+    head.appendChild(tip);
+
+    var frameBox = document.createElement('div');
+    frameBox.className = 'pdf-preview-frame';
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://drive.google.com/file/d/' + id + '/preview';
+    iframe.title = label + ' preview';
+    iframe.loading = 'lazy';
+    iframe.setAttribute('allow', 'autoplay');
+    frameBox.appendChild(iframe);
+
+    wrap.appendChild(head);
+    wrap.appendChild(frameBox);
+
+    // Put the preview right after the block that holds the download button(s).
+    var block = btn.parentElement;
+    while (block && block.parentElement && !block.parentElement.classList.contains('content-page-card')) {
+      block = block.parentElement;
+    }
+    if (block && block.parentElement) {
+      block.parentElement.insertBefore(wrap, block.nextSibling);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addPreview);
+  } else {
+    addPreview();
+  }
+})();
