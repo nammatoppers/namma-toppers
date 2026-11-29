@@ -444,6 +444,12 @@ document.addEventListener('DOMContentLoaded', () => {
     return Object.values(subjects).some((sub) => sub && typeof sub.oral === 'string' && sub.oral.trim() !== '');
   }
 
+  // PDFs hosted on this site open in the on-site viewer (phones would otherwise download them)
+  function viewHref(url) {
+    const u = url.trim();
+    return u.startsWith('/files/') ? '/view.html?file=' + encodeURIComponent(u) : u;
+  }
+
   function typeLabelFor(type) {
     if (type === 'answer-key') return 'Model Answer Key';
     if (type === 'oral') return 'Oral Test';
@@ -577,7 +583,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!isSSLC && assessment === 'sa1') {
           const ariaLabelText = `View Class ${currentClassId} ${subjectObj.name} SA-1 Complete PDF containing Question Paper, Answer Key and Blueprint`;
           actionButtonHtml = `
-            <a href="${pdfUrl.trim()}" target="_blank" rel="noopener noreferrer" class="btn-open-pdf" aria-label="${ariaLabelText}">
+            <a href="${viewHref(pdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn-open-pdf" aria-label="${ariaLabelText}">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -591,7 +597,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const btnText = isNotesMode ? 'Open Notes' : 'Open PDF';
           const ariaLabelText = isNotesMode ? `Open Notes for ${subjectObj.name}` : `Open ${typeLabelFor(currentType)} for ${subjectObj.name}`;
           actionButtonHtml = `
-            <a href="${pdfUrl.trim()}" target="_blank" rel="noopener noreferrer" class="btn-open-pdf" aria-label="${ariaLabelText}">
+            <a href="${viewHref(pdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn-open-pdf" aria-label="${ariaLabelText}">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                 <polyline points="14 2 14 8 20 8"></polyline>
