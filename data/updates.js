@@ -1,0 +1,27 @@
+/**
+ * "New this week" cards on the homepage. Newest first; the first 3 are shown.
+ * href points to a class page; ?exam= opens that exam's tab directly.
+ */
+window.NAMMA_TOPPERS_UPDATES = [
+  {
+    date: "2026-11-29",
+    title: "FA-3 papers for Classes 1 & 2",
+    text: "Model question papers, answer keys and oral tests for Kannada, English, Maths and EVS.",
+    href: "/class-1/?exam=fa3",
+    links: [{ label: "Class 1", href: "/class-1/?exam=fa3" }, { label: "Class 2", href: "/class-2/?exam=fa3" }]
+  },
+  {
+    date: "2026-09-21",
+    title: "SA-1 for Classes 6 & 7 (Kannada medium)",
+    text: "Complete SA-1 packages for all six subjects: model question paper, answer key and blueprint.",
+    href: "/class-6/?exam=sa1",
+    links: [{ label: "Class 6", href: "/class-6/?exam=sa1" }, { label: "Class 7", href: "/class-7/?exam=sa1" }]
+  },
+  {
+    date: "2026-09-18",
+    title: "SA-1 for Classes 1–5 (bilingual)",
+    text: "Complete SA-1 packages for Kannada, English, Maths and EVS.",
+    href: "/class-1/?exam=sa1",
+    links: [{ label: "Class 1", href: "/class-1/?exam=sa1" }, { label: "Class 3", href: "/class-3/?exam=sa1" }, { label: "Class 5", href: "/class-5/?exam=sa1" }]
+  }
+];

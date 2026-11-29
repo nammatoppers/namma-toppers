@@ -1,0 +1,7 @@
+# Netlify rebuilds the homepage and class pages from data/resources.js on every deploy.
+[build]
+  command = "node scripts/build-site.mjs"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "20"
