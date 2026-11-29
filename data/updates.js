@@ -5,6 +5,13 @@
 window.NAMMA_TOPPERS_UPDATES = [
   {
     date: "2026-11-29",
+    title: "FA-3 papers for Classes 3, 4 & 5",
+    text: "Model question papers, answer keys and oral tests for Kannada, English, Maths and EVS.",
+    href: "/class-3/?exam=fa3",
+    links: [{ label: "Class 3", href: "/class-3/?exam=fa3" }, { label: "Class 4", href: "/class-4/?exam=fa3" }, { label: "Class 5", href: "/class-5/?exam=fa3" }]
+  },
+  {
+    date: "2026-11-29",
     title: "FA-3 papers for Classes 1 & 2",
     text: "Model question papers, answer keys and oral tests for Kannada, English, Maths and EVS.",
     href: "/class-1/?exam=fa3",

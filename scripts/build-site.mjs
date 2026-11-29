@@ -165,7 +165,15 @@ for (let c = 1; c <= 10; c++) {
 CLASSES.forEach((k) => (k.empty = k.tabs.length === 0));
 
 const NEW_CLASSES = new Set();
-if (UPDATES[0]) (UPDATES[0].links || []).forEach((l) => { const m = /class-(\d+)/.exec(l.href); if (m) NEW_CLASSES.add(+m[1]); });
+// Uploads from the 7 days up to the newest update count as "New"
+const NEWEST = UPDATES.reduce((m, u) => (u.date > m ? u.date : m), '');
+const isRecent = (u) => !!NEWEST && (new Date(NEWEST) - new Date(u.date)) / 86400000 <= 7;
+const NEW_KEYS = new Set();
+UPDATES.filter(isRecent).forEach((u) => [u.href, ...(u.links || []).map((l) => l.href)].forEach((h) => {
+  const m = /class-(\d+)\/\?exam=([\w-]+)/.exec(h || '');
+  if (m) { NEW_CLASSES.add(+m[1]); NEW_KEYS.add(m[1] + ':' + m[2]); }
+}));
+const isNewExam = (c, exam) => NEW_KEYS.has(c + ':' + exam);
 
 // ---------- shared chrome ----------
 function head({ title, desc, canonical, extra = '', robots = '' }) {
@@ -273,7 +281,7 @@ function pane(t, k) {
   const c = k.c;
   if (t.kind === 'exam') {
     const e = t.exam;
-    const isNew = c && NEW_CLASSES.has(c) && UPDATES[0] && (UPDATES[0].href || '').includes(`exam=${e.id}`);
+    const isNew = c && isNewExam(c, e.id);
     return `<div class="pane-head"><div><h2>Class ${c} ${esc(e.label)} ${e.id === 'midterm' ? 'model papers' : 'model question papers and answer keys'}</h2><p>${esc(e.long)} · ${esc(t.medium.label === 'kannadaMedium' ? 'Kannada medium' : t.medium.label === 'englishMedium' ? 'English medium' : t.medium.label)} · ${YEAR}</p></div>${isNew ? '<span class="pill pill-new">New</span>' : ''}</div>
       <div class="subj-list">${e.subjects.map((s) => subjectRow(s, c, e.id)).join('')}</div>`;
   }
@@ -321,7 +329,7 @@ function classPage(k) {
       : `${uniq.length ? uniq.slice().reverse().join(', ') + ' model question papers with answer keys' : 'Study resources'} for ${subjects.join(', ') || 'all subjects'}. Tap a button to open the PDF.`;
 
   const tabBar = k.tabs.length > 1
-    ? `<div class="tabs" role="tablist" aria-label="Exams and resources">${k.tabs.map((t, i) => `<button class="tab2" role="tab" id="tab-${t.id}" data-tab="${t.id}" aria-controls="pane-${t.id}" aria-selected="${i === 0}"${i ? ' tabindex="-1"' : ''}>${esc(t.label)}${t.kind === 'exam' && NEW_CLASSES.has(c) && UPDATES[0] && (UPDATES[0].href || '').includes(`exam=${t.exam.id}`) ? ' <span class="pill pill-new">New</span>' : ''}</button>`).join('')}</div>`
+    ? `<div class="tabs" role="tablist" aria-label="Exams and resources">${k.tabs.map((t, i) => `<button class="tab2" role="tab" id="tab-${t.id}" data-tab="${t.id}" aria-controls="pane-${t.id}" aria-selected="${i === 0}"${i ? ' tabindex="-1"' : ''}>${esc(t.label)}${t.kind === 'exam' && isNewExam(c, t.id) ? ' <span class="pill pill-new">New</span>' : ''}</button>`).join('')}</div>`
     : '<div style="height:20px"></div>';
 
   const body = k.empty
@@ -367,7 +375,7 @@ function homePage() {
     return `<a class="class-tile${k.empty ? ' is-empty' : ''}" href="/class-${k.c}/">${NEW_CLASSES.has(k.c) ? '<span class="pill pill-new ct-badge">New</span>' : ''}<span class="ct-num">Class<b>${k.c}</b></span><span class="ct-meta">${esc(meta)}</span></a>`;
   }).join('');
 
-  const latest = UPDATES.slice(0, 3).map((u, i) => `<a class="latest-card" href="${esc(u.href)}"><div class="lc-top">${i === 0 ? '<span class="pill pill-new">New</span>' : '<span class="pill pill-soft">Added</span>'}<span class="lc-date">${fmtDate(u.date)}</span></div><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p><span class="lc-go">Open papers →</span></a>`).join('');
+  const latest = UPDATES.slice(0, 3).map((u) => `<a class="latest-card" href="${esc(u.href)}"><div class="lc-top">${isRecent(u) ? '<span class="pill pill-new">New</span>' : '<span class="pill pill-soft">Added</span>'}<span class="lc-date">${fmtDate(u.date)}</span></div><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p><span class="lc-go">Open papers →</span></a>`).join('');
 
   const mediumCard = (id, title, text, list) => `<div class="medium-card" id="${id}"><h3>${title}</h3><p>${text}</p><div class="mc-classes">${list}</div></div>`;
   const classChips = (from, to, filter) => CLASSES.filter((k) => k.c >= from && k.c <= to && filter(k)).map((k) => `<a href="/class-${k.c}/">Class ${k.c}</a>`).join('') || '<span class="pill pill-soft">Coming soon</span>';

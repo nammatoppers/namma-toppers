@@ -420,7 +420,7 @@ window.NAMMA_TOPPERS_RESOURCES = {
     { key: "mathematics", name: "Mathematics", code: "MATH" },
     { key: "evs", name: "EVS", code: "EVS" }
   ];
-  const bilingualClasses = ["1", "2"];
+  const bilingualClasses = ["1", "2", "3", "4", "5"];
   bilingualClasses.forEach((c) => {
     const base = `/files/bilingual/class-${c}/fa3/class-${c}-fa3-`;
     const fa3 = {};
