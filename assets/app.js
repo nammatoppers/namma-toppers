@@ -232,6 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let options = [
         { id: 'fa1', label: 'FA-1' },
         { id: 'fa2', label: 'FA-2' },
+        { id: 'fa3', label: 'FA-3' },
         { id: 'sa1', label: 'SA-1' },
         { id: 'sa2', label: 'SA-2' },
         { id: 'unit-test-model-qp', label: 'Unit Test Model QPs' }
@@ -373,6 +374,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
         buttonsContainer.appendChild(qpBtn);
         buttonsContainer.appendChild(akBtn);
+
+        // Oral test sheets (e.g. FA-3), shown only when available
+        const secObj = data[sectionDataKey];
+        const clsData = secObj && secObj.classes ? secObj.classes[state.classId.toString()] : null;
+        const assessData = clsData && state.assessment !== 'unit-test' ? clsData[state.assessment] : null;
+        const hasOral = assessData && Object.values(assessData).some((s) => s && typeof s.oral === 'string' && s.oral.trim() !== '');
+        if (hasOral) {
+          const oralBtn = document.createElement('a');
+          oralBtn.className = 'action-btn action-qp';
+          oralBtn.href = `resources.html?section=${sectionParam}&class=${state.classId}&assessment=${state.assessment}&type=oral`;
+          oralBtn.innerHTML = `
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+            <line x1="12" y1="19" x2="12" y2="23"></line>
+          </svg>
+          Oral Test
+        `;
+          buttonsContainer.appendChild(oralBtn);
+        }
       }
     }
 
@@ -457,6 +478,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const resources = [
         { id: 'fa1', label: 'FA-1' },
         { id: 'fa2', label: 'FA-2' },
+        { id: 'fa3', label: 'FA-3' },
         { id: 'sa1', label: 'SA-1' },
         { id: 'sa2', label: 'SA-2' },
         { id: 'notes', label: 'Notes' },

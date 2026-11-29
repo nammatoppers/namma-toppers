@@ -48,6 +48,7 @@ function createPrimaryClass(name, fa1Config = null, fa2Config = null, sa1Config 
     name: name,
     fa1: fa1Config || JSON.parse(JSON.stringify(defaultPrimarySubjects)),
     fa2: fa2Config || JSON.parse(JSON.stringify(defaultPrimarySubjects)),
+    fa3: JSON.parse(JSON.stringify(defaultPrimarySubjects)),
     sa1: sa1Config || JSON.parse(JSON.stringify(defaultPrimarySubjects)),
     sa2: JSON.parse(JSON.stringify(defaultPrimarySubjects)),
     unitTestModelQpsUrl: "/unit-test-model-question-papers/"
@@ -59,6 +60,7 @@ function createHigherClass(name, fa1Config = null, fa2Config = null, sa1Config =
     name: name,
     fa1: fa1Config || JSON.parse(JSON.stringify(defaultHigherSubjects)),
     fa2: fa2Config || JSON.parse(JSON.stringify(defaultHigherSubjects)),
+    fa3: JSON.parse(JSON.stringify(defaultHigherSubjects)),
     sa1: sa1Config || JSON.parse(JSON.stringify(defaultHigherSubjects)),
     sa2: JSON.parse(JSON.stringify(defaultHigherSubjects)),
     notes: JSON.parse(JSON.stringify(defaultHigherNotesSubjects)),
@@ -70,6 +72,7 @@ function createSSLCConfig() {
   return {
     fa1: JSON.parse(JSON.stringify(defaultHigherSubjects)),
     fa2: JSON.parse(JSON.stringify(defaultHigherSubjects)),
+    fa3: JSON.parse(JSON.stringify(defaultHigherSubjects)),
     sa1: JSON.parse(JSON.stringify(defaultHigherSubjects)),
     sa2: JSON.parse(JSON.stringify(defaultHigherSubjects)),
     notes: JSON.parse(JSON.stringify(defaultHigherNotesSubjects)),
@@ -408,5 +411,30 @@ window.NAMMA_TOPPERS_RESOURCES = {
   }
 
 };
+
+// FA-3 (2026–27): PDFs hosted on the site under /files/<section>/class-<n>/fa3/
+(function addFA3() {
+  const subjects = [
+    { key: "kannada", name: "Kannada", code: "KAN" },
+    { key: "english", name: "English", code: "ENG" },
+    { key: "mathematics", name: "Mathematics", code: "MATH" },
+    { key: "evs", name: "EVS", code: "EVS" }
+  ];
+  const bilingualClasses = ["1", "2"];
+  bilingualClasses.forEach((c) => {
+    const base = `/files/bilingual/class-${c}/fa3/class-${c}-fa3-`;
+    const fa3 = {};
+    subjects.forEach((s) => {
+      fa3[s.key] = {
+        name: s.name,
+        code: s.code,
+        questionPaper: `${base}${s.key}-question-paper.pdf`,
+        answerKey: `${base}${s.key}-answer-key.pdf`,
+        oral: `${base}${s.key}-oral-test.pdf`
+      };
+    });
+    window.NAMMA_TOPPERS_RESOURCES.bilingual.classes[c].fa3 = fa3;
+  });
+})();
 
 window.NammaResources = window.NAMMA_TOPPERS_RESOURCES;

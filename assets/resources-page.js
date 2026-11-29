@@ -175,6 +175,8 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentType = (urlParams.get('type') || 'question-paper').toLowerCase();
   if (currentType.includes('answer')) {
     currentType = 'answer-key';
+  } else if (currentType.includes('oral')) {
+    currentType = 'oral';
   } else {
     currentType = 'question-paper';
   }
@@ -304,6 +306,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const sslcOptions = [
         { id: 'fa1', label: 'FA-1' },
         { id: 'fa2', label: 'FA-2' },
+        { id: 'fa3', label: 'FA-3' },
         { id: 'sa1', label: 'SA-1' },
         { id: 'sa2', label: 'SA-2' },
         { id: 'notes', label: 'Notes' },
@@ -327,6 +330,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let options = [
         { id: 'fa1', label: 'FA-1' },
         { id: 'fa2', label: 'FA-2' },
+        { id: 'fa3', label: 'FA-3' },
         { id: 'sa1', label: 'SA-1' },
         { id: 'sa2', label: 'SA-2' },
         { id: 'unit-test-model-qp', label: 'Unit Test Model QPs' }
@@ -431,6 +435,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  function currentAssessmentHasOral() {
+    if (isSSLC || assessment === 'notes' || assessment === 'unit-test' || assessment === 'sa1') return false;
+    const sectionObj = data[sectionDataKey];
+    const classData = sectionObj && sectionObj.classes ? sectionObj.classes[currentClassId.toString()] : null;
+    const subjects = classData ? classData[assessment] : null;
+    if (!subjects) return false;
+    return Object.values(subjects).some((sub) => sub && typeof sub.oral === 'string' && sub.oral.trim() !== '');
+  }
+
+  function typeLabelFor(type) {
+    if (type === 'answer-key') return 'Model Answer Key';
+    if (type === 'oral') return 'Oral Test';
+    return 'Model Question Paper';
+  }
+
   // Render Resource Type Toggle (Supporting Model / Official / Previous distinctions)
   function renderTypeSelector() {
     if (!typeGroupEl || !typeSelectorContainer) return;
@@ -458,6 +477,13 @@ document.addEventListener('DOMContentLoaded', () => {
       { id: 'question-paper', label: qpLabel },
       { id: 'answer-key', label: akLabel }
     ];
+
+    // Show an "Oral Test" option only when this assessment has oral sheets.
+    if (currentAssessmentHasOral()) {
+      types.push({ id: 'oral', label: 'Oral Test' });
+    } else if (currentType === 'oral') {
+      currentType = 'question-paper';
+    }
 
     types.forEach((item) => {
       const btn = document.createElement('button');
@@ -519,7 +545,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!targetSubjects) return;
 
     const isAnswerKey = currentType === 'answer-key';
-    const keyType = isAnswerKey ? 'answerKey' : 'questionPaper';
+    const isOral = currentType === 'oral';
+    const keyType = isOral ? 'oral' : (isAnswerKey ? 'answerKey' : 'questionPaper');
 
     const subjKeys = Object.keys(targetSubjects);
 
@@ -562,7 +589,7 @@ document.addEventListener('DOMContentLoaded', () => {
           `;
         } else {
           const btnText = isNotesMode ? 'Open Notes' : 'Open PDF';
-          const ariaLabelText = isNotesMode ? `Open Notes for ${subjectObj.name}` : (isAnswerKey ? `Open Model Answer Key for ${subjectObj.name}` : `Open Model Question Paper for ${subjectObj.name}`);
+          const ariaLabelText = isNotesMode ? `Open Notes for ${subjectObj.name}` : `Open ${typeLabelFor(currentType)} for ${subjectObj.name}`;
           actionButtonHtml = `
             <a href="${pdfUrl.trim()}" target="_blank" rel="noopener noreferrer" class="btn-open-pdf" aria-label="${ariaLabelText}">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -700,7 +727,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (breadcrumbsEl) {
-        const typeLabel = currentType === 'answer-key' ? 'Model Answer Key' : 'Model Question Paper';
+        const typeLabel = typeLabelFor(currentType);
         const displayAssess = assessment === 'unit-test' ? `Unit Test &rsaquo; Unit ${unit}` : (assessment === 'notes' ? 'Notes' : assessment.toUpperCase());
         if (assessment === 'notes') {
           breadcrumbsEl.innerHTML = `${secTitle} Resources &rsaquo; ${classStr} &rsaquo; <strong>${displayAssess}</strong>`;
@@ -715,7 +742,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (assessment === 'sa1') {
           pageTitleEl.textContent = `${classStr} SA-1 Complete Packages`;
         } else {
-          const typeLabel = currentType === 'answer-key' ? 'Model Answer Key' : 'Model Question Paper';
+          const typeLabel = typeLabelFor(currentType);
           const displayAssess = assessment === 'unit-test' ? `Unit Test Unit ${unit}` : (assessment === 'notes' ? 'Notes' : assessment.toUpperCase());
           pageTitleEl.textContent = `${classStr} ${displayAssess} ${assessment === 'notes' ? '' : typeLabel}`.trim();
         }
@@ -773,6 +800,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderAssessmentSelector();
     renderUnitSelector();
     renderTypeSelector();
+    updateUrlParams();
     renderSubjects();
     updateBreadcrumbs();
   }
