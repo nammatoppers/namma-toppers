@@ -1,3 +1,7 @@
+# Send the Netlify subdomain to the real domain (avoid duplicate site in Google)
+https://nammatoppers.netlify.app/* https://nammatoppers.in/:splat 301!
+http://nammatoppers.netlify.app/* https://nammatoppers.in/:splat 301!
+
 ﻿# 301 Redirects for Obsolete Unit Test URLs
 /resources.html?section=bilingual&class=1&assessment=unit-test /bilingual/class-1/unit-test-model-question-papers/ 301!
 /resources.html?section=bilingual&class=2&assessment=unit-test /bilingual/class-2/unit-test-model-question-papers/ 301!
