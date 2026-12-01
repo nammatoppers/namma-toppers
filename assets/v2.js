@@ -69,6 +69,7 @@
       });
     });
     var want = new URLSearchParams(location.search).get('exam');
+    if (want === 'unit-test') want = 'unit-tests';
     if (!want || !select(want, false)) select(tabs[0].getAttribute('data-tab'), false);
   }
 
