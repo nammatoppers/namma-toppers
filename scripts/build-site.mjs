@@ -980,7 +980,7 @@ write('data/search-index.json', JSON.stringify(search));
 
 // sitemap: replace class-page entries
 const smPath = path.join(ROOT, 'sitemap.xml');
-let sm = fs.readFileSync(smPath, 'utf8');
+let sm = fs.readFileSync(smPath, 'utf8').replace(/^﻿/, '');
 sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/class-\d+\/<\/loc>[\s\S]*?<\/url>/g, '');
 const classUrls = CLASSES.filter((k) => !k.empty).map((k) => `\n  <url>\n    <loc>${SITE}/class-${k.c}/</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`).join('');
 sm = sm.replace(/(<url>\s*<loc>https:\/\/nammatoppers\.in\/<\/loc>\s*<lastmod>)[^<]*(<\/lastmod>[\s\S]*?<\/url>)/, `$1${TODAY}$2${classUrls}`);
