@@ -1,0 +1,2732 @@
+{
+ "1/kannada/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಒಂದು ವಾಕಯದಲ್ಲಿ ಉತತರಸಿರ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/kannada/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಒಂದು ವಾಕಯದಲ್ಪಿ ಉತತರಸಿರ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "V",
+    "text": "",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "1/kannada/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಈ ಕೆಳಗಿನ ಪದ್ಗಳ ಅರ್ಥ ಬರೆಯಿರ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "1/kannada/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "6 × 1 = 6",
+    "total": 6
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "1/kannada/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಗೆರೆ ಎಳೆದು ಹೆಂದಿಸು",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "6 × 1 = 6",
+    "total": 6
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/kannada/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/kannada/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಈ ಕೆಳಗಿನ್ ಪದಗಳ ಅರ್ಥ ಬರೆಯಿರ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "1/kannada/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "1/kannada/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂದಿಸಿ ಬರೆಯಿರಿ. (ಚಿತ್ರದೊಂದಿಗೆ ಪದಗಳನ್ನು ಗೆರೆ ಎಳೆದು ಜೋಡಿಸು)",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಕೆಳಗಿನ ಸೂಚನೆಯಂತೆ ಗೆರೆ ಎಳೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಅಕ್ಷರ ಜೋಡಿಸಿ ಪದ ರಚಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಪದ್ಯವನ್ನು ಆಧರಿಸಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/kannada/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಗೆರೆ ಎಳೆದು ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಗುಂಪಿಗೆ ಸೇರದ ಪದಕ್ಕೆ ವೃತ್ತಹಾಕಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಚಿತ್ರಗಳನ್ನು ನೋಡಿ ಅವುಗಳ ಹೆಸರನ್ನು ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "1/kannada/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಈ ಕೆಳಗಿನ ದಿನಾಂಕಗಳನ್ನು ಹೊಂದಿಸಿ ಬರೆ. (ಗೆರೆ ಎಳೆದು - ಹೊಂದಿಸು)",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಕೆಳಗಿನ ವಾಕ್ಯಗಳು ಸರಿ ಇದ್ದರೆ ✔ ಚಿಹ್ನೆಯನ್ನು, ತಪ್ಪಿದ್ದರೆ ✘ ಚಿಹ್ನೆಯನ್ನು ಹಾಕಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಇವುಗಳಲ್ಲಿ ಸರಿಯಾದ ಪದ ಆರಿಸಿ ವೃತ್ತ ಹಾಕಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಬಿಟ್ಟಿರುವ ಜಾಗಕ್ಕೆ ಆವರಣದಲ್ಲಿ ನೀಡಿರುವ ಪದಗಳಲ್ಲಿ ಸರಿಯಾದ ಪದವನ್ನು ಆಯ್ದು ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "1/kannada/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಕೆಳಗಿನ ಚಿತ್ರಗಳನ್ನು ನೋಡಿ, ಅವುಗಳ ಹೆಸರನ್ನು ಆಯ್ದು ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಸಜಾತಿ ಮತ್ತು ವಿಜಾತಿ ಒತ್ತಕ್ಷರ ಪದಗಳನ್ನು ಗುರುತಿಸಿ",
+    "marks": "1 × 5 = 5",
+    "total": 5
+   },
+   {
+    "no": "III",
+    "text": "ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಒತ್ತಕ್ಷರವುಳ್ಳ ಅಕ್ಷರಗಳಿಗೆ 2 ಪದಗಳನ್ನು ಬರೆಯಿರಿ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/kannada/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಚಿತ್ರಗಳನ್ನು ನೋಡಿ ಅವುಗಳ ಹೆಸರನ್ನು ಹೇಳಿ, ಕೊಟ್ಟಿರುವ ಜಾಗದಲ್ಲಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಗುಂಪಿಗೆ ಸೇರದ ಪದಕ್ಕೆ ವೃತ್ತ ಹಾಕಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಈ ಕೆಳಗಿನ ವಾಕ್ಯಗಳಿಗೆ ಹೌದು / ಇಲ್ಲ ಎಂದು ಉತ್ತರಿಸು",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "1/kannada/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಈ ಪದ್ಯದಲ್ಲಿ ಬರುವ ಪ್ರಾಸ ಪದಗಳನ್ನು ಗುರುತಿಸಿ ಗೆರೆ ಎಳೆದು ಜೋಡಿಸಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಚಿತ್ರಗಳನ್ನು ನೋಡಿ ಅವುಗಳ ಹೆಸರನ್ನು ಹೇಳಿರಿ/ ಆವರಣದಲ್ಲಿರುವ ಪ್ರಾಣಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಬಿಟ್ಟ ಪದ ಆರಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "1/kannada/15": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಈ ಕೆಳಗಿನ ವಾಕ್ಯಗಳನ್ನು ಓದಿ ಸರಿ ತಪ್ಪು ಗುರುತಿಸಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಈ ಕೆಳಗಿನ ಸಂಬಂಧಗಳ ಹೆಸರು ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಈ ಕೆಳಗಿನ ಪದಗಳನ್ನು ಸರಿಯಾಗಿ ಜೋಡಿಸಿ ಅರ್ಥಪೂರ್ಣ ವಾಕ್ಯ ರಚಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "1/kannada/16": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ತುಂಬಿರಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "ದಿನನಿತ್ಯ ತೊಳೆಯಬೇಕಾದ ಅಂಗಗಳ ಹೆಸರನ್ನು ಆರಿಸಿ, ಕೊಟ್ಟಿರುವ ಜಾಗದಲ್ಲಿ ಬರೆಯಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "1/kannada/17": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ತುಂಬಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಕೆಳಗಿನ ವಾಕ್ಯವನ್ನು ಯಾರು ಯಾರಿಗೆ ಹೇಳಿದರು / ಕೇಳಿದರು ಎಂದು ಬರೆಯಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "1/english/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following capital letters to small letters",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Notice the initial sounds of the words in each row. Circle the odd one out",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Look at the pictures and make meaningful sentences using words given in the bracket",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/english/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Read the poem below and answer the questions that follow",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Look at the picture of a bathroom. Label the things in it",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "1/english/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Circle the odd one",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Describe the lion",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "1/english/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following with their rhymings",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Circle the words that start with the same sound",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Circle the odd one",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Identify the number of syllables in the following words",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/english/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the birds",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Identify the relationship between two words and find a word that has a similar",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks with suitable words",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Name the animals",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/english/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Select the correct answer among the following options",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Circle the odd one",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "1/english/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Write true or false",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Guess me, who am I?",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "1/english/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Write One-Word Answers",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Choose the correct answers",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Write True or False",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Circle the Odd One Out",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "1/english/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the Following",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Answer the following question",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Circle the Odd One",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/mathematics/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Tick on circle shapes",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Tick on triangle shapes and cross on square shapes",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Tick the object which can slide",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "V",
+    "text": "Tick the object which can roll",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "VI",
+    "text": "Colour the following figures with the help of directions given in each part",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/mathematics/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the pictures which is more than 5",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Write the missing numbers",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Count and circle the correct number",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw any 4 fruits",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/mathematics/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Write the number of dots on each bug",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Colour the tens frames to show the number",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Circle the smallest number",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "Circle the biggest number",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "V",
+    "text": "Write the numbers from the biggest to the smallest",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "VI",
+    "text": "Follow the pattern and write the number pairs in the given table",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/mathematics/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Add and write",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Solve the problem",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Count the fingers and write in the boxes and add the numbers",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "VI",
+    "text": "Subtract in your own way",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 0,
+  "total": 8
+ },
+ "1/mathematics/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Add / Subtract and match the following",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Subtract the following",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Solve the problem",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Look at the pictures and fill in the blanks",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Show how you can add these numbers on ginladi",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/mathematics/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions: / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Answer the following questions: / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions: / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "What would you choose to find the length of this object. Circle it",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Answer the following questions: / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/mathematics/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following by drawing lines / ಗೆರೆ ಎಳೆದು ಹೊಂದಿಸಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Write the missing numbers. / ಬಿಟ್ಟಿರುವ ಸಂಖ್ಯೆಗಳನ್ನು ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Fill the blanks. / ಬಿಟ್ಟ ಜಾಗ ತುಂಬಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/mathematics/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Look at the pattern and extend them by Colouring",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "What comes next in the sequence? / ಚಿತ್ರ ವಿನ್ಯಾಸ ಪೂರ್ಣಗೊಳಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Study the pattern and fill in the missing numbers",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "IV",
+    "text": "Fill in the boxes in sequence. / ವಿನ್ಯಾಸದಲ್ಲಿ ಬಿಟ್ಟಿರುವ ಚಿತ್ರ ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "1/mathematics/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the situation time with the picture",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Colour the activity that usually takes longer time",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Tick (✔) the correct answer to the following statements",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following questions: / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/mathematics/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Count and find the total of each item / ಎಣಿಸಿ ಬರೆದು ಮೊತ್ತ ಕಂಡುಹಿಡಿಯಿರಿ",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Circle the wrong answers. / ತಪ್ಪಾದ ಲೆಕ್ಕಗಳ ಸುತ್ತ ಗೆರೆ ಹಾಕಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Answer as the sample given / ನೀಡಿರುವ ಮಾದರಿಯಂತೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "How many? Answer as the sample given. / ಎಷ್ಟಿವೆ? ನೀಡಿರುವ ಮಾದರಿಯಂತೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 2,
+  "total": 10
+ },
+ "1/mathematics/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Look at these coins and notes, and write their denominations below",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Add and write the answer. / ಕೂಡಿಸಿ ಮೊತ್ತ ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Answer the following. / ಕೆಳಗಿನವುಗಳಿಗೆ ಉತ್ತರಿಸಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following / ಕೆಳಗಿನವುಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 3,
+  "total": 10
+ },
+ "1/evs/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Circle the odd one out",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks choosing the correct answer",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/evs/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "6 × 1 = 6",
+    "total": 6
+   },
+   {
+    "no": "II",
+    "text": "Circle the odd word",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/evs/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Circle the odd one out",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 3,
+  "total": 10
+ },
+ "1/evs/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Circle the odd one",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "1/evs/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the bracket",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Write True / False",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "1/evs/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Circle the odd one / ಭಿನ್ನವಾದದ್ದನ್ನು ವೃತ್ತ ಹಾಕಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Circle the things to make these food items",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following / ಈ ಕೆಳಗಿನವುಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "1/evs/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks / ಖಾಲಿ ಜಾಗಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Look at the pictures and write the uses of water",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the questions / ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/evs/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the Following: / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Find odd one out and circle it",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Fill in the Blanks: / ಖಾಲಿ ಜಾಗಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Fill the given picture with colours / ನೀಡಿರುವ ಚಿತ್ರಕ್ಕೆ ಬಣ್ಣ ತುಂಬಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "1/evs/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the facilities with their use",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the Blanks / ಖಾಲಿ ಜಾಗಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Circle the odd one / ಗುಂಪಿಗೆ ಸೇರದ ಪದಕ್ಕೆ ವೃತ್ತ ಹಾಕಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Write true / false / ಸರಿ / ತಪ್ಪು ಎಂದು ಬರೆಯಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "1/evs/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Write the Names of the Following Pictures / ಈ ಕೆಳಗಿನ ಚಿತ್ರಗಳ ಹೆಸರುಗಳನ್ನು ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the Blanks: / ಖಾಲಿ ಜಾಗಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions / ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw the picture of the Sun and colour it",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "2/kannada/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "ಒಂದು ವಾಕಯದಲ್ಲಿ ಉತತರಸಿರ",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/kannada/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "7 × 1 = 7",
+    "total": 7
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/kannada/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಯಾದ್ ಉತತರವನುನ ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರ",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/kannada/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/kannada/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಖಾಲ್ಲ ಬಿಟ್ಟುರುವ ಜಾಗಗಳಲ್ಲಿ ಸರಯಾದ್ ಪದ್ ಬರೆಯಿರ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/kannada/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಮಾದ್ರಯಂತೆ ಬರೆಯಿರ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/kannada/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/kannada/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "6 × 1 = 6",
+    "total": 6
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಮಾದ್ರಯಂತೆ ಪದ್ ಬರೆಯಿರ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/english/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Choose the correct answer",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Circle the odd sound out",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/english/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Look at the picture carefully. Write any 3 things you see in the picture",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Choose the correct answers",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Circle the correct words that describe the sun",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Imagine that you are in the park shown in the picture. Write any 2 games you would like to play",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "2/english/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill the missing letter",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Write True or False",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Match the following",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following question",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "2/english/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Arrange the action in order",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill the missing letter",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Write the other gender",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Choose the correct answer",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/english/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Circle the odd one out",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the vehicles with their mode of transport",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Write the opposite word",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Write suitable article for the following (a or an)",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "V",
+    "text": "Draw and colour any one vehicle you like most",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/english/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions in a sentence each",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Circle ch letters",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw the route from your home to school",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Rearrange the jumbled letters",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "2/mathematics/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Look at the picture. Count and write the number of objects",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks with suitable answer given in the brackets",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "III",
+    "text": "Arrange the given numbers as directed",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/mathematics/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Name the shapes of the following figures",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "2/mathematics/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Write the missing numbers",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Complete the following patterns",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "2/mathematics/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Write the shapes of the shadows when torch light falls on the objects",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill the blanks with suitable answer given in the bracket",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Complete the following pattern",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "2/mathematics/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Answer the following questions",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Write the number of horizontal, vertical and slant lines in the given figure",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/mathematics/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the following",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "2/evs/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 11,
+  "total": 10
+ },
+ "2/evs/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks with the appropriate answer",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "III",
+    "text": "Write the names of the animals shown in the pictures",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "2/evs/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Mark the following sentences as True or False",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Look at the picture and write the parts of the plant",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Write any two flower names you know",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "2/evs/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "6 × 1 = 6",
+    "total": 6
+   },
+   {
+    "no": "III",
+    "text": "Look at the picture and name the game",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 14,
+  "total": 10
+ },
+ "2/evs/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match and write",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Solve the following riddle",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "III",
+    "text": "Write True or False",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "Write any one part of your body",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 15,
+  "total": 10
+ },
+ "3/kannada/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಈ ಕೆಳಗಿನ್ ಪದ್ಗಳಿಗೆ ಅರ್ಥ ಬರೆಯಿರ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/kannada/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಈ ಕೆಳಗಿನ ಪರಶೆನಗಳಿಗೆ ಒಂದು ಪದ / ವಾಕಯದಲ್ಲಿ ಉತತರಸಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಈ ಪದಗಳಿಗೆ ಅರ್ಥ ಬರೆಯಿರ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/kannada/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೆಂದಿಸಿ ಬರೆಯಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಸರಯಾದ ಪದಗಳಂದ ಖಾಲಿ ಜಾಗ ತುಂಬಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/kannada/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಈ ಕೆಳಗಿನ್ ಪದಗಳಿಗೆ ಅರ್ಥ ಬರೆಯಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಈ ಪರಶೆನಗಳಿಗೆ ಒಂದು ವಾಕಯದಲ್ಲಿ ಉತತರಸಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/kannada/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟು ಸಥಳಗಳಲ್ಲಿ ಸರಯಾದ ಉತತರ ಆರಸಿ ಬರೆಯಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/kannada/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/kannada/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಒಂದು ವಾಕಯದಲ್ಲಿ ಉತತರಸಿರ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "3/kannada/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/english/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "3/english/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "3/english/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blank",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "V",
+    "text": "Write about your best friend",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "3/english/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Identify the playthings and write their names",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Write the actions which you see in the pictures",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Match the following",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "3/english/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer given in the bracket",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the following toys with their names",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Write the plural form of the given words",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Write the opposite word of the underlined word in the sentence",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "3/english/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Say whether True or False",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Look at the pictures and choose the correct word from the brackets",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks using he or she",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Write the past tense form of the verb given in the bracket",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Write a few lines about the picture using the clues given below",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "3/mathematics/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill the blanks with suitable answer",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Tick the longest name and cross the shortest name in the following",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Group the below objects into two groups as indicated",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "3/mathematics/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Look at the shapes and follow the instructions",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Count the shapes and fill in the blanks",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/mathematics/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the table",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Answer the following on the basis of the Snake and Ladder board",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Write the numbers in the blank spaces so that each petal adds up to 100",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "3/mathematics/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Solve using ginladi",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Solve the following question",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "3/mathematics/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following by drawing the lines",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Count and write the number of rectangles in the following picture",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "3/mathematics/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Write the missing numbers",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Count and write the numbers",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Use the proper sign (<, >)",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "3/mathematics/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Solve the following",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following question",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "3/evs/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "9 × 1 = 9",
+    "total": 9
+   },
+   {
+    "no": "II",
+    "text": "Identify the relationship and answer",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "8 × 1 = 8",
+    "total": 8
+   },
+   {
+    "no": "II",
+    "text": "Answer the following",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Answer the questions",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer in two to three sentences",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "3/evs/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "7 × 1 = 7",
+    "total": 7
+   },
+   {
+    "no": "II",
+    "text": "Answer the following",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "6 × 1 = 6",
+    "total": 6
+   },
+   {
+    "no": "II",
+    "text": "Match the organisms with the places where they live",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "8 × 1 = 8",
+    "total": 8
+   },
+   {
+    "no": "II",
+    "text": "Identify the relationship and answer",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Identify the word that does not belong to the group",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Write the equipment required for the following",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Answer in one sentence",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Name the materials used to build the following houses",
+    "marks": "3 × 2 = 6",
+    "total": 6
+   },
+   {
+    "no": "II",
+    "text": "Match the objects with their uses",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Who am I?",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "3/evs/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Write True or False",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Answer in one or two sentences",
+    "marks": "4 × 2 = 8",
+    "total": 8
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "3/evs/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following",
+    "marks": "5 × 1 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "Name the sense organ used for each task",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Write True or False",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "3/evs/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the types of teeth with their functions",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Write True or False",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ }
+}

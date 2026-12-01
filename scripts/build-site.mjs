@@ -323,7 +323,7 @@ function classPage(k) {
       { '@type': 'ListItem', position: 2, name, item: canonical }
     ]
   };
-  const switcher = CLASSES.map((x) => `<a href="/class-${x.c}/" class="${x.c === c ? 'is-current' : ''}${x.empty ? ' is-empty' : ''}"${x.c === c ? ' aria-current="page"' : ''}>${x.c === 10 ? 'Class 10' : 'Class ' + x.c}</a>`).join('');
+  const switcher = CLASSES.filter((x) => !x.empty || x.c === c).map((x) => `<a href="/class-${x.c}/" class="${x.c === c ? 'is-current' : ''}${x.empty ? ' is-empty' : ''}"${x.c === c ? ' aria-current="page"' : ''}>${x.c === 10 ? 'Class 10' : 'Class ' + x.c}</a>`).join('');
   const sub = k.empty
     ? `Papers for ${name} are on the way.`
     : c === 10
@@ -370,7 +370,7 @@ function homePage() {
   const live = CLASSES.filter((k) => !k.empty);
   const unitCount = CLASSES.flatMap((k) => k.tabs.filter((t) => t.kind === 'unit').flatMap((t) => t.items)).reduce((n, u) => n + u.units, 0);
   const notesCount = CLASSES.flatMap((k) => k.tabs.filter((t) => t.kind === 'notes').flatMap((t) => t.groups.flatMap((g) => g.items))).length;
-  const tiles = CLASSES.map((k) => {
+  const tiles = CLASSES.filter((k) => !k.empty).map((k) => {
     const exams = k.tabs.filter((t) => t.kind === 'exam').length;
     const extras = k.tabs.filter((t) => t.kind !== 'exam').map((t) => t.label.toLowerCase());
     const meta = k.empty ? 'Coming soon' : k.c === 10 ? 'SSLC · notes, papers' : `${k.media[0].replace(' medium', '')} · ${exams} exam${exams === 1 ? '' : 's'}${extras.length ? ' + ' + extras.join(', ') : ''}`;
@@ -465,10 +465,9 @@ ${header('')}
     <section class="sec sec-alt" aria-labelledby="medium-h">
       <div class="wrap">
         <div class="sec-head"><div><div class="sec-kicker">Browse by medium</div><h2 id="medium-h">Bilingual, Kannada and English medium</h2></div></div>
-        <div class="medium-grid">
+        <span id="english-medium" aria-hidden="true"></span><div class="medium-grid medium-grid-3">
           ${mediumCard('bilingual-resources', 'Bilingual · Classes 1–5', 'English and Kannada papers for the bilingual curriculum, with answer keys and oral tests.', classChips(1, 5, (k) => !k.empty && k.media.includes('Bilingual')))}
           ${mediumCard('kannada-medium', 'Kannada medium · Classes 6–9', 'Kannada, English, Hindi, Maths, Science and Social Science papers, plus Class 6 chapter notes.', classChips(6, 9, (k) => !k.empty && k.media.includes('Kannada medium')))}
-          ${mediumCard('english-medium', 'English medium · Classes 1–9', 'English medium papers are being prepared. Join Telegram to be told when they go live.', classChips(1, 9, (k) => k.media.includes('English medium')))}
           ${mediumCard('sslc-zone', 'SSLC · Class 10', 'First Language English chapter notes and midterm model papers for the board exam.', '<a href="/class-10/">Open SSLC zone</a>')}
         </div>
       </div>
@@ -575,6 +574,26 @@ const page = (rel, title, desc, canonicalPath, ld, body, extraScripts = '') => {
   UT_URLS.push(canonicalPath);
 };
 
+const UT_PAT = fs.existsSync(path.join(ROOT, 'data/unit-patterns.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/unit-patterns.json'), 'utf8')) : {};
+function patternHtml(c, k, u, S) {
+  const p = UT_PAT[`${c}/${k}/${u.n}`];
+  if (!p || p.sections.length < 2) return '';
+  const local = (u.qp || '').startsWith('/files/');
+  if (k === 'kannada' && !local) return ''; // older Kannada papers use a legacy font; their text can't be read reliably
+  const rows = p.sections.map((x) => {
+    let t = x.text || '';
+    if (t.includes(' / ')) t = t.split(' / ')[0].trim();
+    if (!local && /[ಀ-೿]/.test(t)) t = '';
+    return { no: x.no, t, m: x.marks, tot: x.total };
+  });
+  if (rows.some((r) => !r.t || !r.m)) return '';
+  const total = rows.reduce((n, r) => n + (r.tot || 0), 0);
+  const parts = rows.map((r) => `${r.t.replace(/[.:]+$/, '').toLowerCase()} (${r.tot} mark${r.tot === 1 ? '' : 's'})`);
+  return `<div class="pdf-inline-head" style="margin-top:0"><h2>Paper pattern</h2><p>${total} marks · ${rows.length} sections</p></div>
+      <p class="pattern-sum">This Class ${c} ${esc(S)} unit test on <b>${esc(u.title)}</b> has ${rows.length} sections: ${esc(parts.slice(0, -1).join(', '))} and ${esc(parts[parts.length - 1])}.</p>
+      <div class="pyq"><table><thead><tr><th>Section</th><th>What students do</th><th>Marks</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${r.no}</td><td>${esc(r.t.replace(/[.:]+$/, ''))}</td><td style="white-space:nowrap">${esc(r.m)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
 // Hub
 {
   const newUnits = [];
@@ -663,7 +682,8 @@ for (const c of utClasses) {
         extra: utActions(c, k, sub, u, true) + (!u.ak && sub.keyAll ? '<p class="key-note">The answer key PDF covers all units of this subject.</p>' : '')
       }) + `
     <div class="cp-body"><div class="wrap">
-      ${ok(u.qp) ? `<div class="pdf-inline-head" style="margin-top:0"><h2>Model question paper</h2><p>Scroll to see the full paper. Use the buttons above to download or print.</p></div>
+      ${patternHtml(c, k, u, S)}
+      ${ok(u.qp) ? `<div class="pdf-inline-head"${UT_PAT[`${c}/${k}/${u.n}`] ? '' : ' style="margin-top:0"'}><h2>Model question paper</h2><p>Scroll to see the full paper. Use the buttons above to download or print.</p></div>
       <div class="pdf-inline" data-pdf="${esc(u.qp.trim())}" data-title="Class ${c} ${esc(S)} unit test ${u.n}"><div class="pdf-inline-status">Loading paper…</div></div>` : ''}
       <div class="next-grid">
         ${prev ? `<a class="next-card" href="${utUnitUrl(c, k, prev.n)}"><small>← Previous · Unit ${prev.n}</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
@@ -685,6 +705,266 @@ for (const c of utClasses) {
   }
 }
 
+// ---------- info & legal pages ----------
+const CONTACT_EMAIL = 'gikrit89@gmail.com';
+const INFO_PAGES = [];
+function readLegal(file) {
+  const html = fs.readFileSync(path.join(ROOT, file), 'utf8');
+  const art = /<article class="legal">([\s\S]*?)<\/article>/.exec(html);
+  let inner = art ? art[1] : ((/<div class="content-page-card">([\s\S]*?)<\/div>\s*<\/div>\s*<\/main>/.exec(html) || [])[1] || '');
+  inner = inner.replace(/<h1[^>]*>[\s\S]*?<\/h1>/i, '').replace(/href="index\.html/g, 'href="/').replace(/href="([a-z-]+\.html)"/g, 'href="/$1"');
+  return inner.trim();
+}
+function infoPage(file, title, h1, desc, inner, extraHead = '') {
+  const body = `
+    <div class="cp-hero"><div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><span>${esc(h1)}</span></nav>
+      <div class="cp-title"><div><h1>${esc(h1)}</h1></div></div>
+      <div style="height:22px"></div>
+    </div></div>
+    <div class="cp-body"><div class="wrap"><article class="legal">
+${inner}
+    </article></div></div>`;
+  INFO_PAGES.push([file, head({ title, desc, canonical: `${SITE}/${file}`, extra: extraHead }) + `\n<body class="v2">\n${header('')}\n  <main>${body}\n  </main>\n${footer()}`]);
+}
+const stats = () => ({ classes: CLASSES.filter((k) => !k.empty).length, units: utTotal, notes: CLASSES.flatMap((k) => k.tabs.filter((t) => t.kind === 'notes').flatMap((t) => t.groups.flatMap((g) => g.items))).length });
+
+infoPage('about.html', 'About Namma Toppers | Who Runs It and How Papers Are Made', 'About Namma Toppers',
+  'Namma Toppers is a free, independent, one-person project that prepares model question papers, answer keys, unit tests and notes for Karnataka State Board Classes 1–10.',
+  `<p class="lead"><strong>Namma Toppers</strong> is a free, independent study website for Karnataka State Board students, parents and teachers. It is built and run by one person, as a solo project.</p>
+
+<h2>Why I started it</h2>
+<p>Good practice papers for Karnataka State Board classes are hard to find in one place. They are scattered across WhatsApp groups, often without answer keys, and many don't follow the current textbooks or the Learning-Based Assessment (LBA) pattern. Namma Toppers puts them in one clean place, class by class, for free.</p>
+
+<h2>What you'll find here</h2>
+<ul>
+  <li><strong>Model question papers and answer keys</strong> for FA-1, FA-2, SA-1, FA-3 and more, subject by subject.</li>
+  <li><strong>Chapter-wise unit tests</strong>: ${stats().units} unit tests for bilingual Classes 1–3, each with its chapter name and an answer key, plus oral tests where available.</li>
+  <li><strong>Chapter notes</strong> for Class 6 (Kannada medium) and SSLC First Language English.</li>
+  <li><strong>Oral test sheets</strong> to go with written papers for the lower classes.</li>
+</ul>
+
+<h2>How papers are prepared</h2>
+<ol>
+  <li>Each paper is built from the <strong>current KTBS textbook</strong> chapters for that assessment and follows the <strong>LBA question pattern and marks</strong>.</li>
+  <li>Bilingual papers carry every question in both English and Kannada.</li>
+  <li>Every paper is reviewed before it goes live and is published with its own model answer key.</li>
+  <li>Papers follow the <strong>2026–27</strong> syllabus, and new ones are added before each assessment.</li>
+</ol>
+
+<h2>Corrections</h2>
+<p>If you find a mistake in a paper or answer key, please write to me at <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>. I fix confirmed mistakes and re-publish the corrected PDF.</p>
+
+<h2>Independence</h2>
+<p>Namma Toppers is not affiliated with the Karnataka School Examination and Assessment Board (KSEAB), the Department of School Education or KTBS. These are model papers for practice, not official exam papers. The site is free to use and is supported by advertising.</p>
+
+<h2>Stay updated</h2>
+<p>New papers are announced on <a href="${esc(SOCIAL.telegram || '#')}" target="_blank" rel="noopener">Telegram</a> and <a href="${esc(SOCIAL.whatsapp || '#')}" target="_blank" rel="noopener">WhatsApp</a> the day they are published.</p>`);
+
+infoPage('contact.html', 'Contact Namma Toppers', 'Contact',
+  'Contact Namma Toppers by email for corrections, paper requests, feedback or copyright questions.',
+  `<p class="lead">Namma Toppers is run by one person. I read every message and usually reply within 2–3 days.</p>
+
+<div class="contact-card">
+  <div><div class="sec-kicker">Email</div><a class="contact-mail" href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></div>
+  <a class="btn2 btn2-primary" href="mailto:${CONTACT_EMAIL}?subject=Namma%20Toppers">Write an email</a>
+</div>
+
+<h2>Good reasons to write</h2>
+<ul>
+  <li><strong>A mistake in a paper or answer key:</strong> tell me the class, subject, exam and question number.</li>
+  <li><strong>A request:</strong> a class, subject or chapter you'd like papers for.</li>
+  <li><strong>Feedback</strong> about the website.</li>
+  <li><strong>Copyright questions:</strong> see the <a href="/copyright.html">copyright policy</a> for what to include.</li>
+</ul>
+
+<h2>Updates</h2>
+<p>For new papers, the fastest way is to follow Namma Toppers on <a href="${esc(SOCIAL.telegram || '#')}" target="_blank" rel="noopener">Telegram</a>, <a href="${esc(SOCIAL.whatsapp || '#')}" target="_blank" rel="noopener">WhatsApp</a>, <a href="${esc(SOCIAL.youtube || '#')}" target="_blank" rel="noopener">YouTube</a> or <a href="${esc(SOCIAL.instagram || '#')}" target="_blank" rel="noopener">Instagram</a>.</p>`);
+
+for (const [file, h1, title, desc] of [
+  ['privacy-policy.html', 'Privacy Policy', 'Privacy Policy | Namma Toppers', 'How Namma Toppers uses cookies, Google Analytics and Google AdSense, and your privacy choices.'],
+  ['terms.html', 'Terms of Use', 'Terms of Use | Namma Toppers', 'Terms for using Namma Toppers study materials and website.'],
+  ['disclaimer.html', 'Educational Disclaimer', 'Educational Disclaimer | Namma Toppers', 'Namma Toppers model papers are for practice and are not official KSEAB papers.'],
+  ['copyright.html', 'Copyright & Takedown Policy', 'Copyright & Takedown Policy | Namma Toppers', 'How to report copyright concerns to Namma Toppers.']
+]) {
+  let inner = readLegal(file).replace(/support@nammatoppers\.in/g, CONTACT_EMAIL);
+  infoPage(file, title, h1, desc, inner);
+}
+
+// ---------- notes pages (SSLC English + Class 6) ----------
+const NOTE_PAGES = [];
+const NOTE_URLS = [];
+const notePage = (rel, urlPath, title, desc, ld, body, extra = '', robots = '') => {
+  NOTE_PAGES.push([rel, head({ title, desc, canonical: SITE + urlPath, extra: ld, robots }) + `\n<body class="v2">\n${header(urlPath.startsWith('/sslc') ? 'sslc' : 'classes')}\n  <main>${body}\n  </main>\n${footer(extra)}`]);
+  if (!robots) NOTE_URLS.push(urlPath);
+};
+const inl = (s) => esc(s).replace(/\[(\d+M)\]/g, '<span class="pill pill-soft">$1</span>');
+function renderBlocks(blocks, title) {
+  return blocks.map((b) => {
+    if (b.table) return `<div class="pyq"><table><caption>${esc(b.caption || '')}</caption><thead><tr><th>${esc(b.table[0][0])}</th><th>${esc(b.table[0][1])}</th></tr></thead><tbody>${b.table.slice(1).map((r) => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div>`;
+    if (b.h2) return `<h2>${esc(b.h2.charAt(0).toUpperCase() + b.h2.slice(1).toLowerCase())}</h2>`;
+    if (b.h3) return (b.h3.replace(/[’']/g, "'").toLowerCase() === String(title).replace(/[’']/g, "'").toLowerCase()) ? '' : `<h3>${esc(b.h3)}</h3>`;
+    if (b.q) return `<h3 class="qa-q">${inl(b.q)}</h3>`;
+    if (b.a) return `<p class="qa-a"><b>Answer:</b> ${inl(b.a)}</p>`;
+    if (b.ul) return `<ul>${b.ul.map((x) => `<li>${inl(x)}</li>`).join('')}</ul>`;
+    if (b.p) return `<p>${inl(b.p)}</p>`;
+    return '';
+  }).join('\n');
+}
+const notesHero = ({ crumbs, h1, sub, pills, extra = '' }) => utHero({ crumbs, h1, sub, pills, extra });
+
+// SSLC First Language English
+{
+  const E = R.sslcFirstLanguageEnglish || {};
+  const SN = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/sslc-notes.json'), 'utf8'));
+  const cats = [['prose', 'Prose'], ['poetry', 'Poetry'], ['supplementary', 'Supplementary reading']];
+  const all = cats.flatMap(([g]) => (E.notes && E.notes[g]) || []);
+  const hubUrl = '/sslc/first-language-english/';
+  const crumbs0 = [['Home', '/'], ['SSLC', '/class-10/'], ['First Language English', hubUrl]];
+  all.forEach((n, i) => {
+    const d = SN[n.id] || { blocks: [], words: 0 };
+    const author = d.author || '';
+    const catLabel = cats.find(([g]) => g === n.category)?.[1] || n.category;
+    const prev = all[i - 1], next = all[i + 1];
+    if (ok(n.pdfUrl)) pdfs.add(n.pdfUrl.trim());
+    const qCount = d.blocks.filter((b) => b.q).length;
+    const body = notesHero({
+      crumbs: [...crumbs0, [n.title]],
+      h1: esc(n.title),
+      sub: `${author ? 'By ' + esc(author) + ' · ' : ''}SSLC First Language English (${esc(catLabel)}) notes: summary, ${qCount} solved questions, reference-to-context answers and past board exam marks.`,
+      pills: [['Class 10 · SSLC', 'pill-teal'], [catLabel, 'pill-teal'], [`${YEAR}`]],
+      extra: ok(n.pdfUrl) ? `<div class="ut-actions subj-actions"><a class="act act-primary" href="${esc(href(n.pdfUrl))}"${ext(n.pdfUrl)} data-res="notes" data-class="10" data-subject="english">${ICON.file} <span class="lg">Download notes PDF</span><span class="sm">Notes PDF</span></a></div>` : ''
+    }) + `
+    <div class="cp-body"><div class="wrap">
+      <article class="legal notes">
+${renderBlocks(d.blocks, n.title) || `<p>${esc(n.summary || '')}</p>`}
+      </article>
+      <div class="next-grid">
+        ${prev ? `<a class="next-card" href="${prev.url}"><small>← Previous</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
+        ${next ? `<a class="next-card is-next" href="${next.url}"><small>Next →</small><strong>${esc(next.title)}</strong></a>` : ''}
+      </div>
+      <div class="group-title" style="margin-top:28px">All First Language English chapters</div>
+      <div class="ch-links">${all.map((x, j) => `<a href="${x.url}"${x.id === n.id ? ' class="is-current" aria-current="page"' : ''}><b>${j + 1}</b><span>${esc(x.title)}</span></a>`).join('')}</div>
+    </div></div>`;
+    notePage(n.url.replace(/^\//, '') + 'index.html', n.url,
+      `${n.title} Notes, Question Answers | SSLC First Language English ${YEAR}`,
+      `${n.title}${author ? ' by ' + author : ''}: SSLC First Language English summary, ${qCount} question answers, reference to context and past board exam marks. Karnataka Class 10, ${YEAR}.`,
+      breadcrumbLd([['Home', '/'], ['SSLC', '/class-10/'], ['First Language English', hubUrl], [n.title, n.url]]), body);
+    search.push({ t: `SSLC English notes: ${n.title}`, k: `${author} class 10 sslc first language english question answers summary`, u: n.url, g: 'Notes', w: 1 });
+  });
+  // Hub
+  const cards = cats.map(([g, lab]) => {
+    const list = (E.notes && E.notes[g]) || [];
+    if (!list.length) return '';
+    return `<div class="group-title">${lab}</div><div class="ch-grid">${list.map((n) => {
+      const d = SN[n.id] || {};
+      return `<div class="ch-card"><div class="ch-top"><span class="ch-unit">${lab}</span></div><a class="ch-title" href="${n.url}">${esc(n.title)}</a>${d.author ? `<div class="ch-kn">${esc(d.author)}</div>` : ''}<p class="ch-kn">${esc((n.summary || '').slice(0, 150))}${(n.summary || '').length > 150 ? '…' : ''}</p><div class="ch-acts"><a class="ch-btn is-paper" href="${n.url}">${ICON.book} Read notes</a></div></div>`;
+    }).join('')}</div>`;
+  }).join('');
+  const mid = E.midterm || [];
+  const midRows = mid.map((m) => { [m.questionPaper, m.answerKey].filter(ok).forEach((u) => pdfs.add(u)); return `<div class="ch-card"><div class="ch-top"><span class="ch-unit">Midterm model paper</span></div><span class="ch-title">${esc(m.setName)}</span><div class="ch-acts"><a class="ch-btn is-paper" href="${esc(href(m.questionPaper))}"${ext(m.questionPaper)} data-res="question-paper" data-class="10">${ICON.file} Paper</a><a class="ch-btn is-key" href="${esc(href(m.answerKey))}"${ext(m.answerKey)} data-res="answer-key" data-class="10">${ICON.key} Key</a></div></div>`; }).join('');
+  const hubBody = notesHero({
+    crumbs: [['Home', '/'], ['SSLC', '/class-10/'], ['First Language English']],
+    h1: 'SSLC First Language English notes',
+    sub: `Chapter-wise notes for all ${all.length} lessons: summaries, solved question answers, reference to context and the marks each chapter carried in past board exams.`,
+    pills: [[`${all.length} chapters`, 'pill-teal'], ['Class 10 · SSLC'], [`${YEAR}`]]
+  }) + `
+    <div class="cp-body"><div class="wrap">
+${cards}
+      ${midRows ? `<div class="group-title" style="margin-top:28px">Midterm model question papers</div><div class="ch-grid">${midRows}</div>` : ''}
+    </div></div>`;
+  notePage('sslc/first-language-english/index.html', hubUrl, `SSLC First Language English Notes ${YEAR}: Chapter-wise Summary and Question Answers | Namma Toppers`,
+    `Free SSLC First Language English notes for all ${all.length} chapters: summaries, solved question answers, reference to context and past board exam marks. Karnataka Class 10, ${YEAR}.`,
+    breadcrumbLd([['Home', '/'], ['SSLC', '/class-10/'], ['First Language English', hubUrl]]), hubBody);
+  // Midterm page
+  const midBody = notesHero({
+    crumbs: [['Home', '/'], ['SSLC', '/class-10/'], ['First Language English', hubUrl], ['Midterm papers']],
+    h1: 'SSLC First Language English midterm model papers',
+    sub: `${mid.length} midterm model question papers, each with a model answer key.`,
+    pills: [[`${mid.length} sets`, 'pill-teal'], ['Class 10 · SSLC'], [`${YEAR}`]]
+  }) + `<div class="cp-body"><div class="wrap"><div class="ch-grid">${midRows}</div>
+    <div class="note-box" style="margin-top:24px">Revise each chapter first: <a href="${hubUrl}" style="color:var(--nt-teal-d);font-weight:700">First Language English notes →</a></div></div></div>`;
+  notePage('sslc/first-language-english/midterm-model-question-papers/index.html', hubUrl + 'midterm-model-question-papers/',
+    `SSLC First Language English Midterm Model Question Papers ${YEAR} with Answer Keys | Namma Toppers`,
+    `Free SSLC First Language English midterm model question papers with answer keys, ${YEAR}.`,
+    breadcrumbLd([['Home', '/'], ['SSLC', '/class-10/'], ['First Language English', hubUrl], ['Midterm papers', hubUrl + 'midterm-model-question-papers/']]), midBody, '', 'noindex, follow');
+}
+
+// Class 6 notes (Kannada medium)
+{
+  const C6 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/class6-notes.json'), 'utf8'));
+  const order = ['kannada', 'english', 'hindi', 'mathematics', 'science', 'social-science'];
+  const sName = { kannada: 'Kannada', english: 'English', hindi: 'Hindi', mathematics: 'Maths', science: 'Science', 'social-science': 'Social Science' };
+  const hubUrl = '/kannada-medium/class-6/notes/';
+  const subs = order.filter((s) => C6.some((n) => n.subject === s));
+  const bySub = (s) => C6.filter((n) => n.subject === s).sort((a, b) => (a.chapter || 99) - (b.chapter || 99));
+  for (const s of subs) {
+    const list = bySub(s);
+    list.forEach((n, i) => {
+      const url = `${hubUrl}${s}/${n.slug}/`;
+      const prev = list[i - 1], next = list[i + 1];
+      if (ok(n.pdf)) pdfs.add(n.pdf.trim());
+      const body = notesHero({
+        crumbs: [['Home', '/'], ['Class 6', '/class-6/?exam=notes'], ['Notes', hubUrl], [sName[s]]],
+        h1: esc(n.title),
+        sub: `Class 6 ${sName[s]} chapter notes (Kannada medium): summary and quick revision points, with the full notes as a PDF.`,
+        pills: [['Class 6', 'pill-teal'], [sName[s], 'pill-teal'], ['Kannada medium'], [`${YEAR}`]],
+        extra: ok(n.pdf) ? `<div class="ut-actions subj-actions"><a class="act act-primary" href="${esc(href(n.pdf))}"${ext(n.pdf)} data-res="notes" data-class="6" data-subject="${s}">${ICON.file} <span class="lg">Download notes PDF</span><span class="sm">Notes PDF</span></a></div>` : ''
+      }) + `
+    <div class="cp-body"><div class="wrap">
+      <article class="legal notes">
+        ${n.intro ? `<h2>About this chapter</h2><p>${esc(n.intro)}</p>` : ''}
+        ${n.points.length ? `<h2>${esc(n.pointsHeading || 'Quick revision')}</h2><ul>${n.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+      </article>
+      ${ok(n.pdf) ? `<div class="pdf-inline-head"><h2>Full notes</h2><p>Scroll to read the complete notes.</p></div><div class="pdf-inline" data-pdf="${esc(n.pdf.trim())}" data-title="${esc(n.title)}"><div class="pdf-inline-status">Loading notes…</div></div>` : ''}
+      <div class="next-grid">
+        ${prev ? `<a class="next-card" href="${hubUrl}${s}/${prev.slug}/"><small>← Previous</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
+        ${next ? `<a class="next-card is-next" href="${hubUrl}${s}/${next.slug}/"><small>Next →</small><strong>${esc(next.title)}</strong></a>` : ''}
+      </div>
+      <div class="group-title" style="margin-top:28px">Other Class 6 notes</div>
+      <div class="chip-row">${subs.map((x) => `<a href="${hubUrl}#${x}"${x === s ? ' class="is-current"' : ''}>${sName[x]}</a>`).join('')}<a href="/class-6/">Class 6 papers</a></div>
+    </div></div>`;
+      notePage(`kannada-medium/class-6/notes/${s}/${n.slug}/index.html`, url,
+        `Class 6 ${sName[s]} Notes: ${n.title} | Kannada Medium ${YEAR}`,
+        `Class 6 ${sName[s]} notes for ${n.title}: chapter summary and quick revision points with downloadable notes. Karnataka State Board Kannada medium, ${YEAR}.`,
+        breadcrumbLd([['Home', '/'], ['Class 6', '/class-6/'], ['Notes', hubUrl], [n.title, url]]), body, '\n  <script src="/assets/pdf-inline.js" defer></script>');
+    });
+  }
+  const hubBody = notesHero({
+    crumbs: [['Home', '/'], ['Class 6', '/class-6/'], ['Notes']],
+    h1: 'Class 6 chapter notes (Kannada medium)',
+    sub: `Chapter summaries and quick revision points for ${subs.map((s) => sName[s]).join(', ')}.`,
+    pills: [[`${C6.length} chapters`, 'pill-teal'], ['Kannada medium'], [`${YEAR}`]]
+  }) + `
+    <div class="cp-body"><div class="wrap">
+${subs.map((s) => `<div class="group-title" id="${s}">${sName[s]}</div><div class="ch-grid">${bySub(s).map((n) => `<div class="ch-card"><a class="ch-title" href="${hubUrl}${s}/${n.slug}/">${esc(n.title)}</a><p class="ch-kn">${esc((n.intro || '').slice(0, 140))}${(n.intro || '').length > 140 ? '…' : ''}</p><div class="ch-acts"><a class="ch-btn is-paper" href="${hubUrl}${s}/${n.slug}/">${ICON.book} Read notes</a></div></div>`).join('')}</div>`).join('\n')}
+    </div></div>`;
+  notePage('kannada-medium/class-6/notes/index.html', hubUrl, `Class 6 Notes Kannada Medium ${YEAR}: Chapter-wise | Namma Toppers`,
+    `Free Class 6 Kannada medium chapter notes for ${subs.map((s) => sName[s]).join(', ')}: summaries and quick revision points. Karnataka State Board, ${YEAR}.`,
+    breadcrumbLd([['Home', '/'], ['Class 6', '/class-6/'], ['Notes', hubUrl]]), hubBody);
+}
+
+// ---------- PDF viewer page (keeps its own viewer script) ----------
+{
+  const v = fs.readFileSync(path.join(ROOT, 'view.html'), 'utf8');
+  const style = (/<style>[\s\S]*?<\/style>/.exec(v) || [''])[0];
+  const script = (/<script type="module">[\s\S]*?<\/script>/.exec(v) || [''])[0];
+  const body = `
+    <div class="cp-hero"><div class="wrap">
+      <nav class="crumbs" id="viewer-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><strong>View PDF</strong></nav>
+      <div class="cp-title"><div><h1 id="viewer-title">View PDF</h1></div></div>
+      <div class="viewer-actions">
+        <a class="act act-primary" id="viewer-download" href="#" download>${ICON.file} Download PDF</a>
+        <a class="act" id="viewer-back" href="/">← Back</a>
+      </div>
+      <div style="height:10px"></div>
+    </div></div>
+    <div class="cp-body"><div class="wrap">
+      <div class="pdf-pages" id="pdf-pages"><div class="pdf-status" id="pdf-status">Loading PDF…</div></div>
+    </div></div>`;
+  INFO_PAGES.push(['view.html', head({ title: 'View PDF | Namma Toppers', desc: 'View Karnataka State Board model question papers, answer keys and oral tests online on Namma Toppers.', canonical: `${SITE}/view.html`, robots: 'noindex, follow', extra: `  ${style}\n` }) + `\n<body class="v2">\n${header('')}\n  <main>${body}\n  </main>\n${footer('\n  ' + script)}`]);
+}
+
 // ---------- write ----------
 const write = (rel, content) => {
   const p = path.join(ROOT, rel);
@@ -694,6 +974,8 @@ const write = (rel, content) => {
 write('index.html', homePage());
 for (const k of CLASSES) write(`class-${k.c}/index.html`, classPage(k));
 for (const [rel, html] of UT_PAGES) write(rel, html);
+for (const [rel, html] of INFO_PAGES) write(rel, html);
+for (const [rel, html] of NOTE_PAGES) write(rel, html);
 write('data/search-index.json', JSON.stringify(search));
 
 // sitemap: replace class-page entries
@@ -702,9 +984,12 @@ let sm = fs.readFileSync(smPath, 'utf8');
 sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/class-\d+\/<\/loc>[\s\S]*?<\/url>/g, '');
 const classUrls = CLASSES.filter((k) => !k.empty).map((k) => `\n  <url>\n    <loc>${SITE}/class-${k.c}/</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`).join('');
 sm = sm.replace(/(<url>\s*<loc>https:\/\/nammatoppers\.in\/<\/loc>\s*<lastmod>)[^<]*(<\/lastmod>[\s\S]*?<\/url>)/, `$1${TODAY}$2${classUrls}`);
+// thin legacy page: redirected via _redirects, keep it out of the sitemap
+sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/resources\.html<\/loc>[\s\S]*?<\/url>/g, '');
 // unit-test pages
 sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/[^<]*unit-test-model-question-papers[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
-sm = sm.replace(/\s*<\/urlset>\s*$/, '\n' + UT_URLS.map((u) => `  <url>\n    <loc>${SITE}${u}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${/\/unit-\d+\/$/.test(u) ? '0.7' : '0.8'}</priority>\n  </url>`).join('\n') + '\n</urlset>\n');
+sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/(?:sslc|kannada-medium)\/[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
+sm = sm.replace(/\s*<\/urlset>\s*$/, '\n' + [...UT_URLS, ...NOTE_URLS].map((u) => `  <url>\n    <loc>${SITE}${u}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${/\/unit-\d+\/$/.test(u) ? '0.7' : '0.8'}</priority>\n  </url>`).join('\n') + '\n</urlset>\n');
 fs.writeFileSync(smPath, sm);
 
 console.log(`Built ${UT_PAGES.length} unit-test pages (${utTotal} units). Built homepage, ${CLASSES.length} class pages (${CLASSES.filter((k) => k.empty).length} empty), ${search.length} search entries, ${pdfs.size} PDFs.`);

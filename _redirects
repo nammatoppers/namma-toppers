@@ -6,3 +6,13 @@
 /resources.html?section=bilingual&class=5&assessment=unit-test /unit-test-model-question-papers/ 301!
 /resources.html?section=kannada-medium&class=6&assessment=unit-test /unit-test-model-question-papers/ 301!
 /resources.html?assessment=unit-test /unit-test-model-question-papers/ 301!
+
+# Old JS resources page -> new class pages (query-param matches; first match wins)
+/resources.html section=sslc /class-10/ 301!
+/resources.html class=:c assessment=:a /class-:c/?exam=:a 301!
+/resources.html class=:c /class-:c/ 301!
+/resources.html /#classes 301!
+/resources section=sslc /class-10/ 301!
+/resources class=:c assessment=:a /class-:c/?exam=:a 301!
+/resources class=:c /class-:c/ 301!
+/resources /#classes 301!
