@@ -5,6 +5,13 @@
 window.NAMMA_TOPPERS_UPDATES = [
   {
     date: "2026-12-01",
+    title: "25 new Class 1 unit tests, chapter-wise",
+    text: "Kannada (Ch 9–17), Maths (Ch 7–12), EVS (Ch 6–10) and English, each with a model answer key.",
+    href: "/bilingual/class-1/unit-test-model-question-papers/",
+    links: []
+  },
+  {
+    date: "2026-12-01",
     title: "FA-3 papers for Classes 6 & 7 (Kannada medium)",
     text: "Model question papers and answer keys for Kannada, English, Hindi, Maths, Science and Social Science.",
     href: "/class-6/?exam=fa3",

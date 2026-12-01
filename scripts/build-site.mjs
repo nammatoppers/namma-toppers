@@ -18,12 +18,14 @@ const TODAY = new Date().toISOString().slice(0, 10);
 // ---------- load data ----------
 const ctx = { window: {} };
 vm.createContext(ctx);
-for (const f of ['data/resources.js', 'data/updates.js']) {
+for (const f of ['data/resources.js', 'data/updates.js', 'data/unit-tests.js']) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
 }
 const R = ctx.window.NAMMA_TOPPERS_RESOURCES;
 const UPDATES = ctx.window.NAMMA_TOPPERS_UPDATES || [];
 const SOCIAL = ctx.window.NAMMA_TOPPERS_SOCIALS || {};
+const UT = (ctx.window.NAMMA_TOPPERS_UNIT_TESTS || {}).bilingual || {};
+const UT_ORDER = ['kannada', 'english', 'mathematics', 'evs'];
 
 // ---------- helpers ----------
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -87,13 +89,13 @@ function examSubjects(subjects) {
 }
 
 function unitTestsFor(c) {
-  const base = path.join(ROOT, `bilingual/class-${c}/unit-test-model-question-papers`);
-  return listDirs(base).map((s) => ({
-    key: s,
-    name: subjName(s === 'mathematics' ? 'mathematics' : s === 'evs' ? 'evs' : s, { name: s.charAt(0).toUpperCase() + s.slice(1) }),
-    units: listDirs(path.join(base, s)).filter((d) => /^unit-\d+$/.test(d)).length,
-    url: `/bilingual/class-${c}/unit-test-model-question-papers/${s}/`
-  })).sort((a, b) => ['kannada', 'english', 'mathematics', 'evs'].indexOf(a.key) - ['kannada', 'english', 'mathematics', 'evs'].indexOf(b.key));
+  const d = UT[String(c)] || {};
+  return UT_ORDER.filter((k) => d[k] && d[k].units.length).map((k) => ({
+    key: k,
+    name: subjName(k, d[k]),
+    units: d[k].units.length,
+    url: `/bilingual/class-${c}/unit-test-model-question-papers/${k}/`
+  }));
 }
 
 function notesFor(c) {
@@ -206,7 +208,7 @@ function head({ title, desc, canonical, extra = '', robots = '' }) {
   <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/v2.css">
   <link rel="icon" type="image/png" href="/assets/logo-64.png">
   <link rel="apple-touch-icon" href="/assets/logo-192.png">
@@ -235,7 +237,7 @@ function header(active) {
   </header>`;
 }
 
-function footer() {
+function footer(extra = '') {
   const s = [['telegram', 'Telegram'], ['whatsapp', 'WhatsApp'], ['youtube', 'YouTube'], ['instagram', 'Instagram']]
     .filter(([k]) => SOCIAL[k]).map(([k, l]) => `<a href="${esc(SOCIAL[k])}" target="_blank" rel="noopener" data-track="social_click">${l}</a>`).join('');
   const classLinks = CLASSES.filter((k) => !k.empty).map((k) => `<a href="/class-${k.c}/">${k.c === 10 ? 'Class 10 (SSLC)' : 'Class ' + k.c}</a>`).join('');
@@ -254,7 +256,7 @@ function footer() {
       <div class="f-bottom"><span>© ${new Date().getFullYear()} Namma Toppers. Independent educational platform, not affiliated with KSEAB or the Department of School Education.</span><span>Made for Karnataka students</span></div>
     </div>
   </footer>
-  <script src="/assets/v2.js" defer></script>
+  <script src="/assets/v2.js" defer></script>${extra}
 </body>
 </html>
 `;
@@ -519,6 +521,170 @@ for (const k of CLASSES) {
   }
 }
 
+// ---------- unit test pages ----------
+const UT_PAGES = []; // [relPath, html]
+const UT_URLS = [];
+const utBase = (c) => `/bilingual/class-${c}/unit-test-model-question-papers/`;
+const utSubjUrl = (c, k) => `${utBase(c)}${k}/`;
+const utUnitUrl = (c, k, n) => `${utBase(c)}${k}/unit-${n}/`;
+const utClasses = Object.keys(UT).sort((a, b) => a - b);
+const utCount = (c) => UT_ORDER.reduce((n, k) => n + ((UT[c][k] && UT[c][k].units.length) || 0), 0);
+const utTotal = utClasses.reduce((n, c) => n + utCount(c), 0);
+const subjIc = (k) => `<div class="subj-ic ic-${k}" aria-hidden="true">${SUBJ_SHORT[k] || ''}</div>`;
+
+function utActions(c, k, sub, u, big) {
+  const d = `data-class="${c}" data-exam="unit-${u.n}" data-subject="${k}"`;
+  const a = [];
+  const key = u.ak || sub.keyAll;
+  [u.qp, key, u.oral].filter(ok).forEach((x) => pdfs.add(x.trim()));
+  if (ok(u.qp)) a.push(`<a class="act act-primary" href="${esc(href(u.qp))}"${ext(u.qp)} data-res="question-paper" ${d}>${ICON.file} <span class="lg">Model question paper</span><span class="sm">Model paper</span></a>`);
+  if (ok(key)) a.push(`<a class="act act-key" href="${esc(href(key))}"${ext(key)} data-res="answer-key" ${d}>${ICON.key} <span class="lg">Model answer key</span><span class="sm">Answer key</span></a>`);
+  if (ok(u.oral)) a.push(`<a class="act" href="${esc(href(u.oral))}"${ext(u.oral)} data-res="oral" ${d}>${ICON.mic} <span class="lg">Oral test</span><span class="sm">Oral</span></a>`);
+  return big ? `<div class="ut-actions subj-actions">${a.join('')}</div>` : `<div class="subj-actions">${a.join('')}</div>`;
+}
+
+function chCard(c, k, sub, u, label) {
+  const d = `data-class="${c}" data-exam="unit-${u.n}" data-subject="${k}"`;
+  const key = u.ak || sub.keyAll;
+  const b = [];
+  if (ok(u.qp)) b.push(`<a class="ch-btn is-paper" href="${esc(href(u.qp))}"${ext(u.qp)} data-res="question-paper" ${d}>${ICON.file} Paper</a>`);
+  if (ok(key)) b.push(`<a class="ch-btn is-key" href="${esc(href(key))}"${ext(key)} data-res="answer-key" ${d}${u.ak ? '' : ' title="One answer key covers all units"'}>${ICON.key} Key</a>`);
+  if (ok(u.oral)) b.push(`<a class="ch-btn" href="${esc(href(u.oral))}"${ext(u.oral)} data-res="oral" ${d}>${ICON.mic} Oral</a>`);
+  [u.qp, key, u.oral].filter(ok).forEach((x) => pdfs.add(x.trim()));
+  return `<div class="ch-card"><div class="ch-top"><span class="ch-unit">${label || 'Unit ' + u.n}</span>${u.new ? '<span class="pill pill-new">New</span>' : ''}</div><a class="ch-title" href="${utUnitUrl(c, k, u.n)}">${esc(u.title)}</a>${u.titleKn ? `<div class="ch-kn">${esc(u.titleKn)}</div>` : ''}<div class="ch-acts">${b.join('')}</div></div>`;
+}
+
+function utHero({ crumbs, badge, h1, sub, pills, extra = '' }) {
+  return `
+    <div class="cp-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([t, u], i) => (u ? `<a href="${u}">${esc(t)}</a>` : `<span>${esc(t)}</span>`) + (i < crumbs.length - 1 ? '<span>›</span>' : '')).join('')}</nav>
+        <div class="cp-title">${badge ? `<div class="cp-badge" aria-hidden="true">${badge}</div>` : ''}<div><h1>${h1}</h1></div></div>
+        ${sub ? `<p class="cp-sub">${sub}</p>` : ''}
+        <div class="cp-meta">${pills.map((p) => `<span class="pill ${p[1] || 'pill-soft'}">${esc(p[0])}</span>`).join('')}</div>
+        ${extra}
+        <div style="height:22px"></div>
+      </div>
+    </div>`;
+}
+const crumbBase = [['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/']];
+const breadcrumbLd = (items) => `  <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: SITE + u })) })}</script>\n`;
+const classChipsUT = (cur, toUrl) => `<div class="chip-row" style="margin-top:18px">${utClasses.map((c) => `<a href="${toUrl(c)}"${String(c) === String(cur) ? ' class="is-current" aria-current="page"' : ''}>Class ${c}</a>`).join('')}</div>`;
+const page = (rel, title, desc, canonicalPath, ld, body, extraScripts = '') => {
+  UT_PAGES.push([rel, head({ title, desc, canonical: SITE + canonicalPath, extra: ld }) + `\n<body class="v2">\n${header('unit')}\n  <main>${body}\n  </main>\n${footer(extraScripts)}`]);
+  UT_URLS.push(canonicalPath);
+};
+
+// Hub
+{
+  const newUnits = [];
+  utClasses.forEach((c) => UT_ORDER.forEach((k) => (UT[c][k] ? UT[c][k].units : []).forEach((u) => { if (u.new) newUnits.push({ c, k, u }); })));
+  const cards = utClasses.map((c) => {
+    const subs = UT_ORDER.filter((k) => UT[c][k]);
+    return `<a class="ut-class" href="${utBase(c)}"><div class="cp-badge">${c}</div><h3>Class ${c} unit tests</h3><p>${utCount(c)} chapter-wise model question papers · Bilingual</p><div class="mc-classes">${subs.map((k) => `<span class="pill pill-soft">${esc(subjName(k, UT[c][k]))} · ${UT[c][k].units.length}</span>`).join('')}</div><span style="font-weight:700;color:var(--nt-teal-d);font-size:14px">Open Class ${c} →</span></a>`;
+  }).join('');
+  const fresh = newUnits.slice(0, 9).map(({ c, k, u }) => chCard(c, k, UT[c][k], u, `Class ${c} · ${esc(subjName(k, UT[c][k]))} · Unit ${u.n}`)).join('');
+  const body = utHero({
+    crumbs: [['Home', '/'], ['Unit tests']],
+    h1: 'Unit test model question papers',
+    sub: `Chapter-wise 10-mark unit tests with model answer keys and oral tests for Karnataka State Board bilingual Classes ${utClasses[0]}–${utClasses[utClasses.length - 1]}. Pick a class to see every chapter.`,
+    pills: [[`${utTotal} unit tests`, 'pill-teal'], [`Karnataka State Board · ${YEAR}`], ['Free PDFs']]
+  }) + `
+    <div class="cp-body"><div class="wrap">
+      <div class="ut-classes">${cards}</div>
+      ${fresh ? `<div class="sec-head" style="margin-top:40px"><div><div class="sec-kicker">Recently added</div><h2>New unit tests</h2></div><a class="link-more" href="${utBase(1)}">See all Class 1 →</a></div><div class="ch-grid">${fresh}</div>` : ''}
+    </div></div>`;
+  page('unit-test-model-question-papers/index.html',
+    `Unit Test Model Question Papers ${YEAR} with Answer Keys (Classes ${utClasses.join(', ')}) | Namma Toppers`,
+    `Free chapter-wise unit test model question papers with answer keys and oral tests for Karnataka State Board bilingual Classes ${utClasses.join(', ')}: Kannada, English, Maths and EVS, ${YEAR}.`,
+    '/unit-test-model-question-papers/', breadcrumbLd([['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/']]), body);
+}
+
+for (const c of utClasses) {
+  const subs = UT_ORDER.filter((k) => UT[c][k]);
+  // Class page
+  {
+    const cards = subs.map((k) => {
+      const sub = UT[c][k];
+      const list = sub.units.slice(0, 5).map((u) => `<li>${esc(u.title)}</li>`).join('');
+      return `<a class="ut-subject" href="${utSubjUrl(c, k)}"><div class="ut-subject-head">${subjIc(k)}<div><h3>${esc(subjName(k, sub))}</h3><div class="ut-sub">${sub.units.length} unit tests</div></div></div><ol start="${sub.units[0].n}">${list}</ol>${sub.units.length > 5 ? `<span class="ut-sub">+ ${sub.units.length - 5} more chapters</span>` : ''}<span class="lc-go">See all chapters →</span></a>`;
+    }).join('');
+    const body = utHero({
+      crumbs: [...crumbBase, [`Class ${c}`]],
+      badge: c,
+      h1: `Class ${c} unit test model question papers`,
+      sub: `Chapter-wise unit tests for ${subs.map((k) => subjName(k, UT[c][k])).join(', ')}, each with a model answer key. Bilingual (Kannada and English).`,
+      pills: [[`${utCount(c)} unit tests`, 'pill-teal'], ['Bilingual'], [`Karnataka State Board · ${YEAR}`]],
+      extra: classChipsUT(c, utBase)
+    }) + `
+    <div class="cp-body"><div class="wrap">
+      <div class="ut-subjects">${cards}</div>
+      <div class="note-box" style="margin-top:24px">Looking for FA and SA papers too? <a href="/class-${c}/" style="color:var(--nt-teal-d);font-weight:700">Open the Class ${c} page →</a></div>
+    </div></div>`;
+    page(`bilingual/class-${c}/unit-test-model-question-papers/index.html`,
+      `Class ${c} Unit Test Model Question Papers ${YEAR} with Answer Keys | Namma Toppers`,
+      `Free Class ${c} chapter-wise unit test model question papers with answer keys for ${subs.map((k) => subjName(k, UT[c][k])).join(', ')}. Karnataka State Board bilingual, ${YEAR}.`,
+      utBase(c), breadcrumbLd([['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/'], [`Class ${c}`, utBase(c)]]), body);
+  }
+
+  for (const k of subs) {
+    const sub = UT[c][k];
+    const S = subjName(k, sub);
+    // Subject page
+    {
+      const rows = sub.units.map((u) => chCard(c, k, sub, u)).join('');
+      const body = utHero({
+        crumbs: [...crumbBase, [`Class ${c}`, utBase(c)], [S]],
+        badge: c,
+        h1: `Class ${c} ${esc(S)} unit tests`,
+        sub: `${sub.units.length} chapter-wise unit test model question papers with answer keys${sub.units.some((u) => u.oral) ? ' and oral tests' : ''}. Tap a chapter to preview the paper.`,
+        pills: [[`${sub.units.length} chapters`, 'pill-teal'], ['10 marks each'], [`${YEAR}`]],
+        extra: `<div class="chip-row" style="margin-top:18px">${subs.map((x) => `<a href="${utSubjUrl(c, x)}"${x === k ? ' class="is-current" aria-current="page"' : ''}>${esc(subjName(x, UT[c][x]))}</a>`).join('')}</div>`
+      }) + `
+    <div class="cp-body"><div class="wrap">
+      ${sub.keyAll ? `<div class="key-all"><span>${sub.units.some((u) => u.ak) ? `Older chapters share one answer key PDF. Newer chapters have their own key.` : `One answer key PDF covers all ${S} unit tests.`}</span><a class="act act-key" href="${esc(href(sub.keyAll))}"${ext(sub.keyAll)} data-res="answer-key" data-class="${c}" data-subject="${k}">${ICON.key} Open answer key</a></div>` : ''}
+      <div class="ch-grid">${rows}</div>
+      <div class="cp-nav"><a class="btn2 btn2-ghost" href="${utBase(c)}">← All Class ${c} subjects</a><a class="btn2 btn2-ghost" href="/class-${c}/">Class ${c} FA and SA papers →</a></div>
+    </div></div>`;
+      page(`bilingual/class-${c}/unit-test-model-question-papers/${k}/index.html`,
+        `Class ${c} ${S} Unit Test Model Question Papers ${YEAR} (Chapter-wise) | Namma Toppers`,
+        `Free Class ${c} ${S} chapter-wise unit test papers with answer keys: ${sub.units.slice(0, 4).map((u) => u.title).join(', ')} and more. Karnataka State Board, ${YEAR}.`,
+        utSubjUrl(c, k), breadcrumbLd([['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/'], [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)]]), body);
+    }
+    // Unit pages
+    sub.units.forEach((u, i) => {
+      const prev = sub.units[i - 1], next = sub.units[i + 1];
+      const body = utHero({
+        crumbs: [...crumbBase, [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)], [`Unit ${u.n}`]],
+        badge: u.n,
+        h1: esc(u.title),
+        sub: `${u.titleKn ? esc(u.titleKn) + ' · ' : ''}Class ${c} ${esc(S)} unit test ${u.n} · 10-mark model question paper with answer key${u.oral ? ' and oral test' : ''}.`,
+        pills: [[`Class ${c}`, 'pill-teal'], [S, 'pill-teal'], ['10 marks'], [`${YEAR}`]].concat(u.new ? [['New', 'pill-new']] : []),
+        extra: utActions(c, k, sub, u, true) + (!u.ak && sub.keyAll ? '<p class="key-note">The answer key PDF covers all units of this subject.</p>' : '')
+      }) + `
+    <div class="cp-body"><div class="wrap">
+      ${ok(u.qp) ? `<div class="pdf-inline-head" style="margin-top:0"><h2>Model question paper</h2><p>Scroll to see the full paper. Use the buttons above to download or print.</p></div>
+      <div class="pdf-inline" data-pdf="${esc(u.qp.trim())}" data-title="Class ${c} ${esc(S)} unit test ${u.n}"><div class="pdf-inline-status">Loading paper…</div></div>` : ''}
+      <div class="next-grid">
+        ${prev ? `<a class="next-card" href="${utUnitUrl(c, k, prev.n)}"><small>← Previous · Unit ${prev.n}</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
+        ${next ? `<a class="next-card is-next" href="${utUnitUrl(c, k, next.n)}"><small>Next · Unit ${next.n} →</small><strong>${esc(next.title)}</strong></a>` : ''}
+      </div>
+      <div class="group-title" style="margin-top:32px">All Class ${c} ${esc(S)} unit tests</div>
+      <div class="ch-links">${sub.units.map((x) => `<a href="${utUnitUrl(c, k, x.n)}"${x.n === u.n ? ' class="is-current" aria-current="page"' : ''}><b>${x.n}</b><span>${esc(x.title)}</span></a>`).join('')}</div>
+      <div class="group-title" style="margin-top:28px">Other Class ${c} subjects</div>
+      <div class="chip-row">${subs.filter((x) => x !== k).map((x) => `<a href="${utSubjUrl(c, x)}">${esc(subjName(x, UT[c][x]))} unit tests</a>`).join('')}<a href="/class-${c}/">Class ${c} FA and SA papers</a></div>
+    </div></div>`;
+      page(`bilingual/class-${c}/unit-test-model-question-papers/${k}/unit-${u.n}/index.html`,
+        `Class ${c} ${S} Unit Test ${u.n}: ${u.title} | Model Question Paper with Answer Key`,
+        `Free Class ${c} ${S} unit test ${u.n} model question paper for "${u.title}"${u.titleKn ? ` (${u.titleKn})` : ''} with answer key${u.oral ? ' and oral test' : ''}. 10 marks, Karnataka State Board bilingual, ${YEAR}.`,
+        utUnitUrl(c, k, u.n),
+        breadcrumbLd([['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/'], [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)], [`Unit ${u.n}`, utUnitUrl(c, k, u.n)]]),
+        body, '\n  <script src="/assets/pdf-inline.js" defer></script>');
+      search.push({ t: `Class ${c} ${S} unit test ${u.n}: ${u.title}`, k: `${u.titleKn || ''} unit test chapter ${k} model question paper answer key`, u: utUnitUrl(c, k, u.n), g: 'Unit test', w: 1 });
+    });
+  }
+}
+
 // ---------- write ----------
 const write = (rel, content) => {
   const p = path.join(ROOT, rel);
@@ -527,6 +693,7 @@ const write = (rel, content) => {
 };
 write('index.html', homePage());
 for (const k of CLASSES) write(`class-${k.c}/index.html`, classPage(k));
+for (const [rel, html] of UT_PAGES) write(rel, html);
 write('data/search-index.json', JSON.stringify(search));
 
 // sitemap: replace class-page entries
@@ -535,6 +702,9 @@ let sm = fs.readFileSync(smPath, 'utf8');
 sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/class-\d+\/<\/loc>[\s\S]*?<\/url>/g, '');
 const classUrls = CLASSES.filter((k) => !k.empty).map((k) => `\n  <url>\n    <loc>${SITE}/class-${k.c}/</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`).join('');
 sm = sm.replace(/(<url>\s*<loc>https:\/\/nammatoppers\.in\/<\/loc>\s*<lastmod>)[^<]*(<\/lastmod>[\s\S]*?<\/url>)/, `$1${TODAY}$2${classUrls}`);
+// unit-test pages
+sm = sm.replace(/\s*<url>\s*<loc>https:\/\/nammatoppers\.in\/[^<]*unit-test-model-question-papers[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
+sm = sm.replace(/\s*<\/urlset>\s*$/, '\n' + UT_URLS.map((u) => `  <url>\n    <loc>${SITE}${u}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${/\/unit-\d+\/$/.test(u) ? '0.7' : '0.8'}</priority>\n  </url>`).join('\n') + '\n</urlset>\n');
 fs.writeFileSync(smPath, sm);
 
-console.log(`Built homepage, ${CLASSES.length} class pages (${CLASSES.filter((k) => k.empty).length} empty), ${search.length} search entries, ${pdfs.size} PDFs.`);
+console.log(`Built ${UT_PAGES.length} unit-test pages (${utTotal} units). Built homepage, ${CLASSES.length} class pages (${CLASSES.filter((k) => k.empty).length} empty), ${search.length} search entries, ${pdfs.size} PDFs.`);
