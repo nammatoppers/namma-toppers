@@ -1511,6 +1511,282 @@
   "questions": 10,
   "total": 10
  },
+ "2/kannada/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಬಿಡಿಸಿ ಬರ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಆವರಣದಲ್ಲಿರುವ ಉತ್ತರ ಆರಿಸಿ ಬರ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "V",
+    "text": "ಅನುಕ್ರಮವಾಗಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "2/kannada/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಚಿತ್ರನೋ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಉತ್ತರ ಬರ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "V",
+    "text": "ಪದಬಂಧ ರಚಿಸಿ",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
+ "2/kannada/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಆವರಣದಲ್ಲಿರುವ ಉತ್ತರ ಆರಿಸಿ ಬರೆ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "V",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
+ "2/kannada/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "ಅಕ್ಷರ ಜೋ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಪಠ್ಯಪುಸ್ತಕ ಆಧರಿಸಿ ಈ ಪದಗಳ ಅಥ ಬರೆಯಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "ಆವರಣದಲ್ಲಿ ಕೊಟ್ಟಿರುವ ಅಕ್ಷರ ಬಳಸಿ ಖಾಲಿ ಜಾಗ ತುಂಬಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "V",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
+ "2/kannada/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಖಾಲಿ ಬಿಟ್ಟಿರುವ ಜಾಗಗಳಲ್ಲಿ ಸರಿಯಾದ ಪದ ತುಂಬಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
+ "2/kannada/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಚಿತ್ರ ನೋ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "ಕೆಳಗಿನ ಪದಗಳ ಅಥ ಹೊಂಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಖಾಲಿ ಬಿಟ್ಟ ಜಾಗಗಳಲ್ಲಿ ಸರಿಯಾದ ಪದ ತುಂಬಿರಿ",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 6,
+  "total": 0
+ },
+ "2/kannada/15": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಚಿತ್ರ ನೋ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "೭. ಕ್ರಮಾನುಗತವಾಗಿ ಸೂಚನೆ ಬರೆ",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 6,
+  "total": 0
+ },
+ "2/kannada/16": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "ಸರಿಯಾದ ಅಕ್ಷರ ಬರೆಯಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
+ "2/kannada/17": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಚಿತ್ರನೋ",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
  "2/english/1": {
   "sections": [
    {
@@ -1701,6 +1977,198 @@
    }
   ],
   "questions": 6,
+  "total": 10
+ },
+ "2/english/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Complete the words and circle the correct spellings",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Circle True or False for each statement",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw and describe the cloud shapes",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "2/english/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the words with their meanings",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Circle the odd one out",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw and write",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
+  "total": 10
+ },
+ "2/english/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Complete the words",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Circle the odd one out",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Write rhyming words",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Draw and write",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/english/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the words with their meanings",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer in a sentence",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw and write",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/english/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Rearrange the jumbled letters",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Rearrange the words to form sentences",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the question",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "V",
+    "text": "Draw or write",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "2/english/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Complete the words and circle the correct spellings",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Answer the following questions",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Draw or write",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 9,
   "total": 10
  },
  "2/mathematics/1": {
@@ -1965,6 +2433,156 @@
    }
   ],
   "questions": 15,
+  "total": 10
+ },
+ "2/evs/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Look at the pictures and answer the questions",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Odd One Out / ವಿಭಿನ್ನವಾದುದನ್ನು ಗುರುತಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Fill In the Blanks / ಖಾಲಿ ಜಾಗಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "2/evs/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Match the following: / ಹೊಂದಿಸಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Choose the correct answers from the given options",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Odd One Out / ವಿಭಿನ್ನವಾದುದನ್ನು ಗುರುತಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "True Or False / ಸರಿಯೋ ತಪ್ಪೋ ತಿಳಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "2/evs/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answers from the given options",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the following: / ಈ ಕೆಳಗಿನವುಗಳನ್ನು ಹೊಂದಿಸಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Odd One Out / ವಿಭಿನ್ನವಾದುದನ್ನು ಗುರುತಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Fill in the Blanks / ಖಾಲಿ ಜಾಗಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "2/evs/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answers from the given options",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the following: / ಈ ಕೆಳಗಿನವುಗಳನ್ನು ಹೊಂದಿಸಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks ( Hospital, Teachers, Market, Letters )",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Odd One Out / ವಿಭಿನ್ನವಾದುದನ್ನು ಗುರುತಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "2/evs/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answers from the given options",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the following: / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Tick True or False: / ಸರಿ ತಪ್ಪು ಗುರುತಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Fill in the blanks. / ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 6,
   "total": 10
  },
  "3/kannada/1": {

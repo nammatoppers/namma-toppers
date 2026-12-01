@@ -417,6 +417,69 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "qp": "https://drive.google.com/file/d/1pG3zxAi88rJy6rswjdz3XjagD3KtnsNx/view",
       "oral": "https://drive.google.com/file/d/1iA9Plnxle3MPxo4F5kiG-QkEevFML-5V/view",
       "title": "ನನ್ನ ದೇವರು (ಪದ್ಯ)"
+     },
+     {
+      "n": 9,
+      "title": "ಮೂರು ಕಲ್ಲುಗಳು",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-9-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-9-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "ಸತ್ಯವಂತ ಬಾಲಕ",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-10-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-10-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "ಮಂಗಗಳ ಉಪವಾಸ",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-11-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-11-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "ನೇಗಿಲು",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-12-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-12-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 13,
+      "title": "ಸರಳತೆ",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-13-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-13-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 14,
+      "title": "ಕಡಲು",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-14-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-14-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 15,
+      "title": "ಸಹಬಾಳ್ವೆ",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-15-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-15-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 16,
+      "title": "ಕಾವೇರಿ",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-16-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-16-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 17,
+      "title": "ತಾಯಿ",
+      "qp": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-17-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/kannada/class-2-kannada-unit-17-answer-key.pdf",
+      "new": true
      }
     ]
    },
@@ -459,6 +522,48 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "qp": "https://drive.google.com/file/d/1jQ3S3witx0L5eaeGI_AXemzoJD1H30_4/view",
       "oral": "https://drive.google.com/file/d/1JUhb5TuFxu8rABLRtmL29SCm3XxrebFc/view",
       "title": "Between Home and School"
+     },
+     {
+      "n": 7,
+      "title": "A Show of Clouds",
+      "qp": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-7-a-show-of-clouds-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-7-a-show-of-clouds-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 8,
+      "title": "My Name",
+      "qp": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-8-my-name-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-8-my-name-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 9,
+      "title": "The Crow",
+      "qp": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-9-the-crow-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-9-the-crow-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "The Smart Monkey",
+      "qp": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-10-the-smart-monkey-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-10-the-smart-monkey-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "Little Drops of Water",
+      "qp": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-11-little-drops-of-water-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-11-little-drops-of-water-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "We Are All Indians",
+      "qp": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-12-we-are-all-indians-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/english/class-2-english-unit-12-we-are-all-indians-answer-key.pdf",
+      "new": true
      }
     ]
    },
@@ -548,6 +653,46 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "oral": "https://drive.google.com/file/d/1l_uv5pzMsWt4vaAvzcXwc1MTKPd5wGcq/view",
       "title": "I Am Safe",
       "titleKn": "ನಾನು ಸುರಕ್ಷಿತವಾಗಿದ್ದೇನೆ"
+     },
+     {
+      "n": 6,
+      "title": "Our Food",
+      "qp": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-6-our-food-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-6-our-food-answer-key.pdf",
+      "new": true,
+      "titleKn": "ನಮ್ಮ ಆಹಾರ"
+     },
+     {
+      "n": 7,
+      "title": "Water for Life",
+      "qp": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-7-water-for-life-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-7-water-for-life-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಜೀವಕ್ಕೆ ನೀರು"
+     },
+     {
+      "n": 8,
+      "title": "Let Us Move Around",
+      "qp": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-8-let-us-move-around-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-8-let-us-move-around-answer-key.pdf",
+      "new": true,
+      "titleKn": "ನಾವು ಸುತ್ತಾಡೋಣ"
+     },
+     {
+      "n": 9,
+      "title": "Helping Hands Around Us",
+      "qp": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-9-helping-hands-around-us-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-9-helping-hands-around-us-answer-key.pdf",
+      "new": true,
+      "titleKn": "ನಮ್ಮ ಸುತ್ತಮುತ್ತಲಿನ ಸಹಾಯಹಸ್ತಗಳು"
+     },
+     {
+      "n": 10,
+      "title": "The Beautiful Sky",
+      "qp": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-10-the-beautiful-sky-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/evs/class-2-evs-unit-10-the-beautiful-sky-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸುಂದರವಾದ ಆಕಾಶ"
      }
     ]
    }
