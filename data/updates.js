@@ -4,6 +4,13 @@
  */
 window.NAMMA_TOPPERS_UPDATES = [
   {
+    date: "2026-12-01",
+    title: "FA-3 papers for Classes 6 & 7 (Kannada medium)",
+    text: "Model question papers and answer keys for Kannada, English, Hindi, Maths, Science and Social Science.",
+    href: "/class-6/?exam=fa3",
+    links: [{ label: "Class 6", href: "/class-6/?exam=fa3" }, { label: "Class 7", href: "/class-7/?exam=fa3" }]
+  },
+  {
     date: "2026-11-29",
     title: "FA-3 papers for Classes 3, 4 & 5",
     text: "Model question papers, answer keys and oral tests for Kannada, English, Maths and EVS.",

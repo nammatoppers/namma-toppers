@@ -435,6 +435,29 @@ window.NAMMA_TOPPERS_RESOURCES = {
     });
     window.NAMMA_TOPPERS_RESOURCES.bilingual.classes[c].fa3 = fa3;
   });
+
+  // Kannada medium Classes 6–7: paper + answer key (no oral sheets)
+  const higherSubjects = [
+    { key: "kannada", file: "kannada", name: "Kannada", code: "KAN" },
+    { key: "english", file: "english", name: "English", code: "ENG" },
+    { key: "hindi", file: "hindi", name: "Hindi", code: "HIN" },
+    { key: "mathematics", file: "mathematics", name: "Mathematics", code: "MATH" },
+    { key: "science", file: "science", name: "Science", code: "SCI" },
+    { key: "socialScience", file: "social-science", name: "Social Science", code: "SS" }
+  ];
+  ["6", "7"].forEach((c) => {
+    const base = `/files/kannada-medium/class-${c}/fa3/class-${c}-fa3-`;
+    const fa3 = {};
+    higherSubjects.forEach((s) => {
+      fa3[s.key] = {
+        name: s.name,
+        code: s.code,
+        questionPaper: `${base}${s.file}-question-paper.pdf`,
+        answerKey: `${base}${s.file}-answer-key.pdf`
+      };
+    });
+    window.NAMMA_TOPPERS_RESOURCES.kannadaMedium.classes[c].fa3 = fa3;
+  });
 })();
 
 window.NammaResources = window.NAMMA_TOPPERS_RESOURCES;
