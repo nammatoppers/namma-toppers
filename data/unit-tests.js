@@ -1148,6 +1148,110 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "oral": "https://drive.google.com/file/d/1YW2CL37pYN2PHCQXkg98rptVJsWHEGWa/view",
       "title": "Importance of Teeth",
       "titleKn": "ಹಲ್ಲಿನ ಮಹಿಮೆ"
+     },
+     {
+      "n": 13,
+      "title": "Facilities for Our Use",
+      "titleKn": "ನಮ್ಮ ಬಳಕೆಗೆ ಇರುವ ಸೌಲಭ್ಯಗಳು",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-13-facilities-for-our-use-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-13-facilities-for-our-use-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 14,
+      "title": "Modes of Transport",
+      "titleKn": "ಸಾರಿಗೆ ವಿಧಾನಗಳು",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-14-modes-of-transport-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-14-modes-of-transport-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 15,
+      "title": "Communicating Through Letters",
+      "titleKn": "ಪತ್ರಗಳ ಮೂಲಕ ಸಂವಹನ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-15-communicating-through-letters-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-15-communicating-through-letters-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 16,
+      "title": "Deepa's Generation",
+      "titleKn": "ದೀಪಳ ತಲೆಮಾರು",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-16-deepa-s-generation-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-16-deepa-s-generation-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 17,
+      "title": "My Hobby",
+      "titleKn": "ನನ್ನ ಹವ್ಯಾಸ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-17-my-hobby-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-17-my-hobby-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 18,
+      "title": "These People Are Also Like Us",
+      "titleKn": "ಇವರೂ ನಮ್ಮಂತೆಯೇ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-18-these-people-are-also-like-us-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-18-these-people-are-also-like-us-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 19,
+      "title": "Festivals and Fairs",
+      "titleKn": "ಹಬ್ಬಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳು",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-19-festivals-and-fairs-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-19-festivals-and-fairs-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 20,
+      "title": "A Day in My Life",
+      "titleKn": "ನನ್ನ ಜೀವನದ ಒಂದು ದಿನ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-20-a-day-in-my-life-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-20-a-day-in-my-life-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 21,
+      "title": "The Game – Hide and Seek",
+      "titleKn": "ಆಟ – ಕಣ್ಣಾಮುಚ್ಚಾಲೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-21-the-game-hide-and-seek-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-21-the-game-hide-and-seek-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 22,
+      "title": "Story of a Pot",
+      "titleKn": "ಒಂದು ಮಡಕೆಯ ಕಥೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-22-story-of-a-pot-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-22-story-of-a-pot-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 23,
+      "title": "The Earth – Our Home",
+      "titleKn": "ಭೂಮಿ – ನಮ್ಮ ಮನೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-23-the-earth-our-home-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-23-the-earth-our-home-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 24,
+      "title": "Map",
+      "titleKn": "ನಕ್ಷೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-24-map-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-24-map-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 25,
+      "title": "My District – Your District",
+      "titleKn": "ನನ್ನ ಜಿಲ್ಲೆ – ನಿಮ್ಮ ಜಿಲ್ಲೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-25-my-district-your-district-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/evs/class-3-evs-unit-25-my-district-your-district-answer-key.pdf",
+      "new": true
      }
     ]
    }
