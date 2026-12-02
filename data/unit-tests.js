@@ -620,6 +620,38 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "qp": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-7-rani-s-gift-question-paper.pdf",
       "ak": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-7-rani-s-gift-answer-key.pdf",
       "new": true
+     },
+     {
+      "n": 8,
+      "title": "Grouping and Sharing",
+      "titleKn": "ಗುಂಪು ಮಾಡುವುದು ಮತ್ತು ಹಂಚುವುದು",
+      "qp": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-8-grouping-and-sharing-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-8-grouping-and-sharing-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 9,
+      "title": "Which Season Is It?",
+      "titleKn": "ಇದು ಯಾವ ಋತು?",
+      "qp": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-9-which-season-is-it-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-9-which-season-is-it-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "Fun at the Fair",
+      "titleKn": "ಜಾತ್ರೆಯಲ್ಲಿ ಮೋಜು",
+      "qp": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-10-fun-at-the-fair-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-10-fun-at-the-fair-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "Data Handling",
+      "titleKn": "ದತ್ತಾಂಶಗಳ ನಿರ್ವಹಣೆ",
+      "qp": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-11-data-handling-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-11-data-handling-answer-key.pdf",
+      "new": true
      }
     ]
    },

@@ -5,8 +5,8 @@
 window.NAMMA_TOPPERS_UPDATES = [
   {
     date: "2026-12-02",
-    title: "21 new Class 2 unit tests, chapter-wise",
-    text: "Kannada (Ch 9–17), EVS (Ch 6–10), Maths (Ch 7) and 6 new English chapters, each with a model answer key.",
+    title: "25 new Class 2 unit tests, chapter-wise",
+    text: "Kannada (Ch 9–17), EVS (Ch 6–10), Maths (Ch 7–11) and 6 new English chapters, each with a model answer key.",
     href: "/bilingual/class-2/unit-test-model-question-papers/",
     links: []
   },
