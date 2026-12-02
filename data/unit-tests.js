@@ -612,6 +612,14 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "oral": "https://drive.google.com/file/d/1DyLjP_3W3fyRN8KbmAQi_o9qAPTU7g-a/view",
       "title": "Decoration for Festival",
       "titleKn": "ಹಬ್ಬಕ್ಕಾಗಿ ಅಲಂಕಾರ"
+     },
+     {
+      "n": 7,
+      "title": "Rani's Gift",
+      "titleKn": "ರಾಣಿಯ ಉಡುಗೊರೆ",
+      "qp": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-7-rani-s-gift-question-paper.pdf",
+      "ak": "/files/bilingual/class-2/unit-tests/mathematics/class-2-mathematics-unit-7-rani-s-gift-answer-key.pdf",
+      "new": true
      }
     ]
    },

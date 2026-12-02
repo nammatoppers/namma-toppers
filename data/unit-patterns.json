@@ -2309,6 +2309,36 @@
   "questions": 10,
   "total": 10
  },
+ "2/mathematics/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Circle the heaviest one",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Circle the lightest one",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks with the help of the picture",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following questions",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 4,
+  "total": 0
+ },
  "2/evs/1": {
   "sections": [
    {
