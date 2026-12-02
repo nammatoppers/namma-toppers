@@ -907,6 +907,62 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "oral": "https://drive.google.com/file/d/1QKUSp-ET5NOlGJ8FlzO0UdlAUCh4hOFg/view",
       "title": "Raksha Bandhan",
       "titleKn": "ರಕ್ಷಾ ಬಂಧನ"
+     },
+     {
+      "n": 8,
+      "title": "Fair Share",
+      "titleKn": "ನ್ಯಾಯಯುತವಾದ ಹಂಚಿಕೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-8-fair-share-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-8-fair-share-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 9,
+      "title": "House of Hundreds – II",
+      "titleKn": "ನೂರರ ಮನೆ – 2",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-9-house-of-hundreds-ii-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-9-house-of-hundreds-ii-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "Fun at Class Party",
+      "titleKn": "ತರಗತಿಯ ಪಾರ್ಟಿಯಲ್ಲಿ ಮೋಜು",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-10-fun-at-class-party-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-10-fun-at-class-party-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "Filling and Lifting",
+      "titleKn": "ಭರ್ತಿ ಮಾಡುವುದು ಮತ್ತು ಎತ್ತುವುದು",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-11-filling-and-lifting-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-11-filling-and-lifting-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "Give and Take",
+      "titleKn": "ಕೊಡಿ ಮತ್ತು ಪಡೆಯಿರಿ",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-12-give-and-take-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-12-give-and-take-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 13,
+      "title": "Time Goes On",
+      "titleKn": "ಸಮಯ ಸಾಗುತ್ತದೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-13-time-goes-on-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-13-time-goes-on-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 14,
+      "title": "The Surajkund Fair",
+      "titleKn": "ಸೂರಜ್ ಕುಂಡ್ ಜಾತ್ರೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-14-the-surajkund-fair-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/mathematics/class-3-mathematics-unit-14-the-surajkund-fair-answer-key.pdf",
+      "new": true
      }
     ]
    },

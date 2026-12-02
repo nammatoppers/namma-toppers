@@ -3251,6 +3251,204 @@
   "questions": 9,
   "total": 10
  },
+ "3/mathematics/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Observe the figure and choose the correct option",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Answer as instructed",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Match the following",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Choose the correct figure",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 7,
+  "total": 0
+ },
+ "3/mathematics/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick correct option to form given number",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Match the following by drawing the lines",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Write the numbers for the following cards",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 6,
+  "total": 0
+ },
+ "3/mathematics/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Circle the tallest among these children",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Circle the objects whose length is more than one metre",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Answer as instructed",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Write True or False",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "V",
+    "text": "Arrange the objects in increasing order, according to their length",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 6,
+  "total": 0
+ },
+ "3/mathematics/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Observe the given picture and answer the questions",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Fill the following table",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Answer the following",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 8,
+  "total": 0
+ },
+ "3/mathematics/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick the correct one",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Match the following by drawing the lines",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Fill the following table",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Look at the sign and answer",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 2,
+  "total": 0
+ },
+ "3/mathematics/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Observe the calendar and answer the questions",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Match the following by drawing the lines",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following question",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 10,
+  "total": 0
+ },
+ "3/mathematics/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Tick to the malas that are symmetrical and cross to the which is not",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Match the following by drawing the lines",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Draw the mirror image to the below picture",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
  "3/evs/1": {
   "sections": [
    {
