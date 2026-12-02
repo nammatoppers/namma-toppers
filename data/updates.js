@@ -5,9 +5,9 @@
 window.NAMMA_TOPPERS_UPDATES = [
   {
     date: "2026-12-02",
-    title: "7 new Class 3 Maths unit tests",
-    text: "Chapters 8–14, from Fair Share to The Surajkund Fair, each with a model answer key.",
-    href: "/bilingual/class-3/unit-test-model-question-papers/mathematics/",
+    title: "20 new Class 3 unit tests, chapter-wise",
+    text: "Maths (Ch 8–14), Kannada (Ch 9–16) and English (Ch 8–12), each with a model answer key.",
+    href: "/bilingual/class-3/unit-test-model-question-papers/",
     links: []
   },
   {

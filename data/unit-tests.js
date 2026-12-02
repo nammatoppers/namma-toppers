@@ -797,6 +797,62 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "ak": "https://drive.google.com/file/d/1t_sQFmbzccA5ps6UhaGfGAnrEF-b1FmZ/view",
       "oral": "https://drive.google.com/file/d/1nYe0fiRZz4ix3PQbYkb_UZgUEuccSPio/view",
       "title": "ಸಂಕ್ರಾಂತಿ (ಪದ್ಯ)"
+     },
+     {
+      "n": 9,
+      "title": "ಭಗೀರಥ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-9-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-9-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "ಮೃಗಾಲಯದಲ್ಲಿ ಒಂದು ದಿನ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-10-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-10-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "ಜಾತ್ರೆ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-11-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-11-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "ಅನಾರೋಗ್ಯದ ಸಿಂಹ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-12-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-12-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 13,
+      "title": "ಹೊಯ್ಸಳ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-13-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-13-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 14,
+      "title": "ರಾಜನ ಸುಪ್ರಭಾತ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-14-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-14-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 15,
+      "title": "ಆಡೋಣ ಬಾ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-15-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-15-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 16,
+      "title": "ಮುಳುಗದ ಸೂರ್ಯ",
+      "qp": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-16-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/kannada/class-3-kannada-unit-16-answer-key.pdf",
+      "new": true
      }
     ]
    },
@@ -845,6 +901,41 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "ak": "https://drive.google.com/file/d/1KhiZIVx9Nbiylmbin3XJ5tgLuQfL2iK1/view",
       "oral": "https://drive.google.com/file/d/1ff5r1GG_d2NM6N9WMZZovDN1zM3Tv6oC/view",
       "title": "Paper Boats"
+     },
+     {
+      "n": 8,
+      "title": "Thank God!",
+      "qp": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-8-thank-god-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-8-thank-god-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 9,
+      "title": "Madhu's Wish",
+      "qp": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-9-madhu-s-wish-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-9-madhu-s-wish-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "Night",
+      "qp": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-10-night-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-10-night-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "Chanda Mama Counts the Stars",
+      "qp": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-11-chanda-mama-counts-the-stars-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-11-chanda-mama-counts-the-stars-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "Chandrayaan",
+      "qp": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-12-chandrayaan-question-paper.pdf",
+      "ak": "/files/bilingual/class-3/unit-tests/english/class-3-english-unit-12-chandrayaan-answer-key.pdf",
+      "new": true
      }
     ]
    },

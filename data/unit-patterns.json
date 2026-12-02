@@ -2909,6 +2909,234 @@
   "questions": 10,
   "total": 10
  },
+ "3/kannada/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "ಮ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಮ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಸಮ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಿಯ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/15": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಿಯ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "ಮ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/kannada/16": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "ಚಿತ್ರ ನೋ",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
  "3/english/1": {
   "sections": [
    {
@@ -3082,6 +3310,138 @@
   ],
   "questions": 8,
   "total": 10
+ },
+ "3/english/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Write the opposite of the underlined word",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Look at the picture carefully and write three sentences about it",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/english/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Match the following",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Classify the following into Fruits, Sweets and Salty Snacks",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/english/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Make a pair of rhyming words",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Add ‘Sun’ to the following words to make new words",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Draw and label",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/english/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks with ‘here’ or ‘there’",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Write whether the following can be counted easily or not",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "IV",
+    "text": "Rearrange the jumbled letters",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
+ },
+ "3/english/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks with words having ‘Sp’, ‘Sw’, ‘Sk’, ‘St’",
+    "marks": "",
+    "total": null
+   },
+   {
+    "no": "III",
+    "text": "Identify my position",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 0
  },
  "3/mathematics/1": {
   "sections": [
