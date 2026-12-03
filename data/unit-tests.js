@@ -1406,6 +1406,137 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
       "titleKn": "ನಮ್ಮ ರಾಜ್ಯ – ನಮ್ಮ ಹೆಮ್ಮೆ"
      }
     ]
+   },
+   "kannada": {
+    "name": "Kannada",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 9,
+      "title": "ಮಹಿಳಾ ದಿನಾಚರಣೆ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-9-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-9-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "ಸರ್ವಜ್ಞನ ತ್ರಿಪದಿಗಳು",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-10-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-10-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "ವೀರ ಅಭಿಮನ್ಯು",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-11-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-11-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "ಪ್ರವಾಸ ಹೋಗೋಣ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-12-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-12-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 13,
+      "title": "ಬಾವಿಯಲ್ಲಿ ಚಂದ್ರ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-13-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-13-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 14,
+      "title": "ಹುತಾತ್ಮ ಬಾಲಕ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-14-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-14-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 15,
+      "title": "ದುಡಿಮೆಯ ಗರಿಮೆ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-15-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-15-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 16,
+      "title": "ಕನಸುಗಾರ ಕಲಾಂ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-16-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-16-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 17,
+      "title": "ಕಾಡಿನಲ್ಲೊಂದು ಸ್ಪರ್ಧೆ",
+      "qp": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-17-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/kannada/class-4-kannada-unit-17-answer-key.pdf",
+      "new": true
+     }
+    ]
+   },
+   "mathematics": {
+    "name": "Maths",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 8,
+      "title": "Weigh It, Pour It",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-8-weigh-it-pour-it-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-8-weigh-it-pour-it-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಅದನ್ನು ತೂಕ ಮಾಡಿ, ಅದನ್ನು ಸುರಿಯಿರಿ"
+     },
+     {
+      "n": 9,
+      "title": "Equal Groups",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-9-equal-groups-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-9-equal-groups-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸಮಾನ ಗುಂಪುಗಳು"
+     },
+     {
+      "n": 10,
+      "title": "Elephants, Tigers and Leopards",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-10-elephants-tigers-and-leopards-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-10-elephants-tigers-and-leopards-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಆನೆಗಳು, ಹುಲಿಗಳು ಮತ್ತು ಚಿರತೆಗಳು"
+     },
+     {
+      "n": 11,
+      "title": "Fun with Symmetry",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-11-fun-with-symmetry-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-11-fun-with-symmetry-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸಮಮಿತಿಯೊಂದಿಗೆ ವಿನೋದ"
+     },
+     {
+      "n": 12,
+      "title": "Ticking Clocks and Turning Calendar",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-12-ticking-clocks-and-turning-calendar-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-12-ticking-clocks-and-turning-calendar-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಗಡಿಯಾರ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್"
+     },
+     {
+      "n": 13,
+      "title": "The Transport Museum",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-13-the-transport-museum-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-13-the-transport-museum-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸಾರಿಗೆ ವಸ್ತುಸಂಗ್ರಹಾಲಯ"
+     },
+     {
+      "n": 14,
+      "title": "Data Handling",
+      "qp": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-14-data-handling-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/mathematics/class-4-mathematics-unit-14-data-handling-answer-key.pdf",
+      "new": true,
+      "titleKn": "ದತ್ತಾಂಶಗಳ ನಿರ್ವಹಣೆ"
+     }
+    ]
    }
   }
  }

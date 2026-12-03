@@ -6,7 +6,7 @@ window.NAMMA_TOPPERS_UPDATES = [
   {
     date: "2026-12-03",
     title: "Class 4 unit tests are here",
-    text: "EVS (Ch 14–25) and English (Ch 7–12), chapter-wise, each with a model answer key.",
+    text: "Kannada (Ch 9–17), Maths (Ch 8–14), EVS (Ch 14–25) and English (Ch 7–12), each with a model answer key.",
     href: "/bilingual/class-4/unit-test-model-question-papers/",
     links: []
   },

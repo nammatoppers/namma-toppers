@@ -4924,5 +4924,401 @@
   ],
   "questions": 0,
   "total": 0
+ },
+ "4/kannada/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಹೊಂದಿಸಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಗುಂಪಿಗೆ ಸೇರದ ಪದ ಗುರುತಿಸಿ ಬರೆ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಅಕ್ಷರಗಳನ್ನು ಜೋಡಿಸಿ, ಅರ್ಥಪೂರ್ಣ ಪದ ರಚಿಸು",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "4/kannada/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಇವರು ಯಾರು?",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "II",
+    "text": "ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಮೂರನೆಯ ಪದಕ್ಕೆ ಸಂಬಂಧ ಕಲ್ಪಿಸಿ ಬರೆ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ವಿರುದ್ಧ ಪದಗಳನ್ನು ಬರೆ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "ಆವರಣದಲ್ಲಿರುವ ಉತ್ತರಗಳನ್ನು ಆರಿಸಿ ಬಿಟ್ಟ ಸ್ಥಳದಲ್ಲಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಸರಿಯಾದ ಉತ್ತರ ಆರಿಸಿ ಬರೆ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂದಿಸಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಮಾದರಿಯಂತೆ ಬರೆ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಆವರಣದಲ್ಲಿರುವ ಸುಳಿವುಗಳನ್ನು ಆಧರಿಸಿ ಕೆಳಗಿನ ವಾಕ್ಯಗಳನ್ನು ಯಾರು ಹೇಳಿರಬಹುದು? ಎಂಬುದನ್ನು",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಹೊಂದಿಸಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ವಿರುದ್ಧಾರ್ಥಕ ಪದ ಬರೆ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಈ ಕೆಳಗಿನ ಪದಗಳಿಗೆ ಸರಿಯಾದ ಒತ್ತಕ್ಷರ ಬರೆದು ಪದ ಪೂರ್ಣಗೊಳಿಸು",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಆವರಣದಲ್ಲಿ ನೀಡಿರುವ ಅಕ್ಷರ ಬಳಸಿ ಪದಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸು",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಕೊಟ್ಟಿರುವ ಪದ ಗಮನಿಸಿ ವಿರುದ್ಧಾರ್ಥಕ ಪದ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/15": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆ",
+    "marks": "1 × 5 = 5",
+    "total": 5
+   },
+   {
+    "no": "II",
+    "text": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸು",
+    "marks": "1 × 5 = 5",
+    "total": 5
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/16": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ನೀಡಿರುವ ಉತ್ತರಗಳಲ್ಲಿ ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಹೊಂದಿಸಿ ಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳನ್ನು ಬರೆ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/kannada/17": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಮಾದರಿಯಂತೆ ಕೆಳಗಿನವುಗಳನ್ನು ಕೂಡಿಸಿಬರೆ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ನಾನು ಯಾರು? ಯೋಚಿಸಿ ಬರೆ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ವಿರುದ್ಧಾರ್ಥಕ ಪದ ಬರೆಯಿರಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/mathematics/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blank by choosing the correct answer",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Match the object in the left column with their estimated weights in the right column",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "4/mathematics/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Double the given numbers. / ಕೊಟ್ಟಂತಹ ಸಂಖ್ಯೆಗಳನ್ನು ದ್ವಿಗುಣಗೊಳಿಸಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Observe the pattern and complete the answers",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/mathematics/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 5 = 5",
+    "total": 5
+   },
+   {
+    "no": "III",
+    "text": "Reverse the following numbers and add them",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "4/mathematics/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks with appropriate words",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Whether the statements are true or false",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/mathematics/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks with minutes or hours",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks with appropriate words",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "Whether the statements are true or false",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 10,
+  "total": 10
+ },
+ "4/mathematics/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks with suitable answers",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks. / ಬಿಟ್ಟ ಸ್ಥಳವನ್ನು ತುಂಬಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "Match the followings. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "4/mathematics/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Fill in the blanks with suitable answers",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "Pick the odd one out. / ಗುಂಪಿಗೆ ಸೇರದ ಪದ ಗುರುತಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "The table given below represents the daily wages of workers work in a factory",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 6,
+  "total": 10
  }
 }
