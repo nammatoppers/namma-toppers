@@ -1255,6 +1255,158 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
      }
     ]
    }
+  },
+  "4": {
+   "english": {
+    "name": "English",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 7,
+      "title": "Fit Body, Fit Mind, Fit Nation",
+      "qp": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-7-fit-body-fit-mind-fit-nation-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-7-fit-body-fit-mind-fit-nation-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 8,
+      "title": "The Lagori Champions",
+      "qp": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-8-the-lagori-champions-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-8-the-lagori-champions-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 9,
+      "title": "Hekko",
+      "qp": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-9-hekko-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-9-hekko-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "The Swing",
+      "qp": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-10-the-swing-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-10-the-swing-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 11,
+      "title": "A Journey to the Magical Mountains",
+      "qp": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-11-a-journey-to-the-magical-mountains-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-11-a-journey-to-the-magical-mountains-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 12,
+      "title": "Maheshwar",
+      "qp": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-12-maheshwar-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/english/class-4-english-unit-12-maheshwar-answer-key.pdf",
+      "new": true
+     }
+    ]
+   },
+   "evs": {
+    "name": "EVS",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 14,
+      "title": "Traffic Rules",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-14-traffic-rules-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-14-traffic-rules-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸಂಚಾರ ನಿಯಮಗಳು"
+     },
+     {
+      "n": 15,
+      "title": "Transport and Communication",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-15-transport-and-communication-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-15-transport-and-communication-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸಾರಿಗೆ ಮತ್ತು ಸಂಪರ್ಕ"
+     },
+     {
+      "n": 16,
+      "title": "The Changing Families",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-16-the-changing-families-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-16-the-changing-families-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಬದಲಾಗುತ್ತಿರುವ ಕುಟುಂಬಗಳು"
+     },
+     {
+      "n": 17,
+      "title": "Home – The First School",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-17-home-the-first-school-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-17-home-the-first-school-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಮನೆಯೇ ಮೊದಲ ಪಾಠಶಾಲೆ"
+     },
+     {
+      "n": 18,
+      "title": "Each One Is Unique",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-18-each-one-is-unique-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-18-each-one-is-unique-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಪ್ರತಿಯೊಬ್ಬರೂ ವಿಶಿಷ್ಟ"
+     },
+     {
+      "n": 19,
+      "title": "Occupations – Their Importance",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-19-occupations-their-importance-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-19-occupations-their-importance-answer-key.pdf",
+      "new": true,
+      "titleKn": "ವೃತ್ತಿ – ವಿಶೇಷ"
+     },
+     {
+      "n": 20,
+      "title": "Festivals – A Pleasure",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-20-festivals-a-pleasure-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-20-festivals-a-pleasure-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಹಬ್ಬ – ಹರುಷ"
+     },
+     {
+      "n": 21,
+      "title": "Kho...",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-21-kho-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-21-kho-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಖೋ..."
+     },
+     {
+      "n": 22,
+      "title": "Facilities – Improvement",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-22-facilities-improvement-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-22-facilities-improvement-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸೌಲಭ್ಯಗಳು – ಸುಧಾರಣೆ"
+     },
+     {
+      "n": 23,
+      "title": "Dress – Design",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-23-dress-design-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-23-dress-design-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಉಡುಪು – ವಿನ್ಯಾಸ"
+     },
+     {
+      "n": 24,
+      "title": "Journey of the Cloud",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-24-journey-of-the-cloud-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-24-journey-of-the-cloud-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಮೋಡಣ್ಣನ ಪಯಣ"
+     },
+     {
+      "n": 25,
+      "title": "Our State – Our Pride",
+      "qp": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-25-our-state-our-pride-question-paper.pdf",
+      "ak": "/files/bilingual/class-4/unit-tests/evs/class-4-evs-unit-25-our-state-our-pride-answer-key.pdf",
+      "new": true,
+      "titleKn": "ನಮ್ಮ ರಾಜ್ಯ – ನಮ್ಮ ಹೆಮ್ಮೆ"
+     }
+    ]
+   }
   }
  }
 };

@@ -456,3 +456,5 @@ body.v2 {
 .pattern-sum { font-size: 15px; line-height: 1.7; color: var(--nt-text); margin: 6px 0 14px; max-width: 760px; }
 
 .ut-actions.subj-actions { margin-left: 0; justify-content: flex-start; }
+
+.ut-classes { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }

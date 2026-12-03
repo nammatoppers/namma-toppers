@@ -133,7 +133,7 @@ for (let c = 1; c <= 10; c++) {
         });
       }
     }
-    const ut = c <= 3 ? unitTestsFor(c) : [];
+    const ut = c <= 5 ? unitTestsFor(c) : [];
     if (ut.length) tabs.push({ id: 'unit-tests', label: 'Unit tests', kind: 'unit', items: ut });
     const notes = notesFor(c);
     if (notes.length) tabs.push({ id: 'notes', label: 'Notes', kind: 'notes', groups: notes });
@@ -435,7 +435,7 @@ ${header('')}
         <div class="sec-head"><div><div class="sec-kicker">Explore</div><h2 id="more-h">More resources</h2><p>Everything on Namma Toppers, not just question papers.</p></div></div>
         <div class="feature-grid">
           <a class="feature" href="/#classes"><div class="f-ic">${ICON.file}</div><div><h3>Model question papers</h3><p>FA-1, FA-2, SA-1 and FA-3 papers for every subject, each with a model answer key.</p></div></a>
-          <a class="feature" href="/unit-test-model-question-papers/"><div class="f-ic">${ICON.list}</div><div><h3>Unit tests</h3><p>${unitCount} unit-wise 10-mark tests with answer keys and oral sheets. Classes 1–3.</p></div></a>
+          <a class="feature" href="/unit-test-model-question-papers/"><div class="f-ic">${ICON.list}</div><div><h3>Unit tests</h3><p>${unitCount} unit-wise 10-mark tests with answer keys and oral sheets. Classes ${utClasses[0]}–${utClasses[utClasses.length - 1]}.</p></div></a>
           <a class="feature" href="/kannada-medium/class-6/notes/"><div class="f-ic">${ICON.book}</div><div><h3>Chapter notes</h3><p>Chapter summaries and quick revision points for every Class 6 subject, Kannada medium.</p></div></a>
           <a class="feature" href="/class-1/?exam=fa3"><div class="f-ic">${ICON.mic}</div><div><h3>Oral tests</h3><p>Oral assessment sheets to go with the written papers, for Classes 1 and 2.</p></div></a>
           <a class="feature" href="/class-10/"><div class="f-ic">${ICON.cap}</div><div><h3>SSLC board preparation</h3><p>First Language English chapter notes and midterm model papers for Class 10.</p></div></a>
@@ -739,7 +739,7 @@ infoPage('about.html', 'About Namma Toppers | Who Runs It and How Papers Are Mad
 <h2>What you'll find here</h2>
 <ul>
   <li><strong>Model question papers and answer keys</strong> for FA-1, FA-2, SA-1, FA-3 and more, subject by subject.</li>
-  <li><strong>Chapter-wise unit tests</strong>: ${stats().units} unit tests for bilingual Classes 1–3, each with its chapter name and an answer key, plus oral tests where available.</li>
+  <li><strong>Chapter-wise unit tests</strong>: ${stats().units} unit tests for bilingual Classes ${utClasses[0]}–${utClasses[utClasses.length - 1]}, each with its chapter name and an answer key, plus oral tests where available.</li>
   <li><strong>Chapter notes</strong> for Class 6 (Kannada medium) and SSLC First Language English.</li>
   <li><strong>Oral test sheets</strong> to go with written papers for the lower classes.</li>
 </ul>
