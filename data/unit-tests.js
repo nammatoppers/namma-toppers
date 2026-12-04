@@ -1538,6 +1538,282 @@ window.NAMMA_TOPPERS_UNIT_TESTS = {
      }
     ]
    }
+  },
+  "5": {
+   "english": {
+    "name": "English",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 5,
+      "title": "The Frog",
+      "qp": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-5-the-frog-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-5-the-frog-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 6,
+      "title": "What a Tank!",
+      "qp": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-6-what-a-tank-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-6-what-a-tank-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 7,
+      "title": "Gilli Danda",
+      "qp": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-7-gilli-danda-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-7-gilli-danda-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 8,
+      "title": "The Decision of the Panchayat",
+      "qp": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-8-the-decision-of-the-panchayat-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-8-the-decision-of-the-panchayat-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 9,
+      "title": "Vocation",
+      "qp": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-9-vocation-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-9-vocation-answer-key.pdf",
+      "new": true
+     },
+     {
+      "n": 10,
+      "title": "Glass Bangles",
+      "qp": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-10-glass-bangles-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/english/class-5-english-unit-10-glass-bangles-answer-key.pdf",
+      "new": true
+     }
+    ]
+   },
+   "evs": {
+    "name": "EVS",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 9,
+      "title": "Food – Essence of Life",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-9-food-essence-of-life-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-9-food-essence-of-life-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಆಹಾರ – ಜೀವದ ಜೀವಾಳ"
+     },
+     {
+      "n": 10,
+      "title": "Residences",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-10-residences-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-10-residences-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಜನವಸತಿಗಳು"
+     },
+     {
+      "n": 11,
+      "title": "Nature of Matter",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-11-nature-of-matter-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-11-nature-of-matter-answer-key.pdf",
+      "new": true,
+      "titleKn": "ವಸ್ತು ಸ್ವರೂಪ"
+     },
+     {
+      "n": 12,
+      "title": "Elements, Compounds and Mixtures",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-12-elements-compounds-and-mixtures-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-12-elements-compounds-and-mixtures-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಧಾತು, ಸಂಯುಕ್ತ ಮತ್ತು ಮಿಶ್ರಣಗಳು"
+     },
+     {
+      "n": 13,
+      "title": "Amazing Energy",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-13-amazing-energy-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-13-amazing-energy-answer-key.pdf",
+      "new": true,
+      "titleKn": "ವಿಸ್ಮಯ ಶಕ್ತಿ"
+     },
+     {
+      "n": 14,
+      "title": "The Sky",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-14-the-sky-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-14-the-sky-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಬಾನಂಗಳ"
+     },
+     {
+      "n": 15,
+      "title": "Our India – Natural Diversity",
+      "qp": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-15-our-india-natural-diversity-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/evs/class-5-evs-unit-15-our-india-natural-diversity-answer-key.pdf",
+      "new": true,
+      "titleKn": "ನಮ್ಮ ಭಾರತ – ಪ್ರಾಕೃತಿಕ ವೈವಿಧ್ಯತೆ"
+     }
+    ]
+   },
+   "mathematics": {
+    "name": "Maths",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 8,
+      "title": "Weight and Capacity",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-8-weight-and-capacity-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-8-weight-and-capacity-answer-key.pdf",
+      "new": true,
+      "titleKn": "ತೂಕ ಮತ್ತು ಸಾಮರ್ಥ್ಯ"
+     },
+     {
+      "n": 9,
+      "title": "Coconut Farm",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-9-coconut-farm-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-9-coconut-farm-answer-key.pdf",
+      "new": true,
+      "titleKn": "ತೆಂಗಿನ ತೋಟ"
+     },
+     {
+      "n": 10,
+      "title": "Symmetrical Designs",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-10-symmetrical-designs-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-10-symmetrical-designs-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸಮಮಿತಿಯ ವಿನ್ಯಾಸ"
+     },
+     {
+      "n": 11,
+      "title": "Grandmother's Quilt",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-11-grandmother-s-quilt-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-11-grandmother-s-quilt-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಅಜ್ಜಿಯ ರಜಾಯಿ"
+     },
+     {
+      "n": 12,
+      "title": "Racing Seconds",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-12-racing-seconds-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-12-racing-seconds-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಸೆಕೆಂಡ್‌ಗಳ ಓಟ"
+     },
+     {
+      "n": 13,
+      "title": "Animal Jumps",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-13-animal-jumps-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-13-animal-jumps-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಪ್ರಾಣಿ ಜಿಗಿತಗಳು"
+     },
+     {
+      "n": 14,
+      "title": "Maps and Locations",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-14-maps-and-locations-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-14-maps-and-locations-answer-key.pdf",
+      "new": true,
+      "titleKn": "ನಕ್ಷೆಗಳು ಮತ್ತು ಸ್ಥಳಗಳು"
+     },
+     {
+      "n": 15,
+      "title": "Data Through Pictures",
+      "qp": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-15-data-through-pictures-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/mathematics/class-5-mathematics-unit-15-data-through-pictures-answer-key.pdf",
+      "new": true,
+      "titleKn": "ಚಿತ್ರಗಳ ಮೂಲಕ ದತ್ತಾಂಶ"
+     }
+    ]
+   },
+   "kannada": {
+    "name": "Kannada",
+    "keyAll": null,
+    "units": [
+     {
+      "n": 1,
+      "title": "ಪಂಜರ ಶಾಲೆ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-1-lesson-5-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-1-lesson-5-answer-key.pdf",
+      "new": true,
+      "label": "ಗದ್ಯಭಾಗ 5"
+     },
+     {
+      "n": 2,
+      "title": "ಕರಡಿ ಕುಣಿತ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-2-poem-5-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-2-poem-5-answer-key.pdf",
+      "new": true,
+      "label": "ಪದ್ಯಭಾಗ 5"
+     },
+     {
+      "n": 3,
+      "title": "ಮಲ್ಲಜ್ಜಿಯ ಮಳಿಗೆ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-3-lesson-6-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-3-lesson-6-answer-key.pdf",
+      "new": true,
+      "label": "ಗದ್ಯಭಾಗ 6"
+     },
+     {
+      "n": 4,
+      "title": "ಮಗುವಿನ ಮೊರೆ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-4-poem-6-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-4-poem-6-answer-key.pdf",
+      "new": true,
+      "label": "ಪದ್ಯಭಾಗ 6"
+     },
+     {
+      "n": 5,
+      "title": "ಧೀರ ಸೇನಾನಿ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-5-lesson-7-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-5-lesson-7-answer-key.pdf",
+      "new": true,
+      "label": "ಗದ್ಯಭಾಗ 7"
+     },
+     {
+      "n": 6,
+      "title": "ಮೂಡಲ ಮನೆ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-6-poem-7-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-6-poem-7-answer-key.pdf",
+      "new": true,
+      "label": "ಪದ್ಯಭಾಗ 7"
+     },
+     {
+      "n": 7,
+      "title": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-7-lesson-8-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-7-lesson-8-answer-key.pdf",
+      "new": true,
+      "label": "ಗದ್ಯಭಾಗ 8"
+     },
+     {
+      "n": 8,
+      "title": "ಭುವನೇಶ್ವರಿ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-8-poem-8-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-8-poem-8-answer-key.pdf",
+      "new": true,
+      "label": "ಪದ್ಯಭಾಗ 8"
+     },
+     {
+      "n": 9,
+      "title": "ನನ್ನ ರಟ್ಟೆಯ ಬಲ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-9-supplementary-3-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-9-supplementary-3-answer-key.pdf",
+      "new": true,
+      "label": "ಪೂರಕ ಪಾಠ 3"
+     },
+     {
+      "n": 10,
+      "title": "ಮೆಚ್ಚಿನ ಗೊಂಬೆ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-10-supplementary-4-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-10-supplementary-4-answer-key.pdf",
+      "new": true,
+      "label": "ಪೂರಕ ಪಾಠ 4"
+     },
+     {
+      "n": 11,
+      "title": "ಹಿನ್ನುಡಿ",
+      "qp": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-11-supplementary-5-question-paper.pdf",
+      "ak": "/files/bilingual/class-5/unit-tests/kannada/class-5-kannada-unit-11-supplementary-5-answer-key.pdf",
+      "new": true,
+      "label": "ಪೂರಕ ಪಾಠ 5"
+     }
+    ]
+   }
   }
  }
 };

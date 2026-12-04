@@ -5320,5 +5320,923 @@
   ],
   "questions": 6,
   "total": 10
+ },
+ "5/english/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Picture–Word Matching: match the pictures with the correct words",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blank / Write the opposite",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Think and answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/english/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Picture–Word Matching: match the pictures with the correct words",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Language",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Think and answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/english/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Picture–Word Matching: match the pictures with the correct words",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks using words with 'ai' in the middle",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Think and answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/english/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Match the words with their meanings",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Language",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Think and answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/english/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Picture–Word Matching: match the pictures with the correct words",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Language",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Think and answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/english/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "Picture–Word Matching: match the pictures with the correct words",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Language",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Think and answer",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/evs/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks. / ಖಾಲಿ ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "5/evs/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks. / ಖಾಲಿ ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "5/evs/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks. / ಖಾಲಿ ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Answer the following questions (one-mark questions)",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "5/evs/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks. / ಖಾಲಿ ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "5/evs/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks. / ಖಾಲಿ ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "5/evs/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks. / ಖಾಲಿ ಬಿಟ್ಟ ಸ್ಥಳಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 6,
+  "total": 10
+ },
+ "5/evs/15": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Answer the following questions by selecting the correct option",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Mark the following on the map of India",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "Indicate whether the following statements are true or false",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   }
+  ],
+  "questions": 3,
+  "total": 10
+ },
+ "5/mathematics/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options and write it down",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Observe the pictures given below and fill in the blanks",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "Compare the weights using <, =, > signs",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 1,
+  "total": 10
+ },
+ "5/mathematics/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks. / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "III",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "IV",
+    "text": "Solve the following. / ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "5/mathematics/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Observe the picture and answer the given questions",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Observe the picture and answer the questions",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/mathematics/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Answers of following questions. / ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ",
+    "marks": "",
+    "total": null
+   }
+  ],
+  "questions": 0,
+  "total": 3
+ },
+ "5/mathematics/12": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following. / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "Fill in the blanks. / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "IV",
+    "text": "Solve the following questions. / ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳನ್ನು ಬಿಡಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 5,
+  "total": 10
+ },
+ "5/mathematics/13": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer. / ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿರಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Fill in the blanks. / ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "Observe the picture and answer. / ಚಿತ್ರವನ್ನು ಗಮನಿಸಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "State whether the following statements are true (T) or false (F)",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/mathematics/14": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "1-mark questions / 1 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು",
+    "marks": "1 × 6 = 6",
+    "total": 6
+   },
+   {
+    "no": "II",
+    "text": "4 marks questions / 4 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 7,
+  "total": 10
+ },
+ "5/mathematics/15": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "Choose the correct answer from the given options",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "Match the following / ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 4 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "A shopkeeper recorded the number of balloons sold on three days. One balloon symbol represents 5",
+    "marks": "1 × 3 = 3",
+    "total": 3
+   }
+  ],
+  "questions": 3,
+  "total": 10
+ },
+ "5/kannada/1": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 12,
+  "total": 10
+ },
+ "5/kannada/2": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 8,
+  "total": 10
+ },
+ "5/kannada/3": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 12,
+  "total": 10
+ },
+ "5/kannada/4": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಸೂಚನೆಯಂತೆ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/kannada/5": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 12,
+  "total": 10
+ },
+ "5/kannada/6": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರಿ",
+    "marks": "1 × 1 = 1",
+    "total": 1
+   },
+   {
+    "no": "II",
+    "text": "ಸೂಚನೆಯಂತೆ ಉತ್ತರಿಸಿ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 4,
+  "total": 10
+ },
+ "5/kannada/7": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "ಈ ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸೂಚನೆಯಂತೆ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/kannada/8": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಬರೆಯಿರಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "II",
+    "text": "ಆವರಣದಲ್ಲಿ ಸೂಚಿಸಿದಂತೆ ಬರೆಯಿರಿ",
+    "marks": "3 × 1 = 3",
+    "total": 3
+   },
+   {
+    "no": "III",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 12,
+  "total": 10
+ },
+ "5/kannada/9": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಪದ ತುಂಬಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ವಚನ ಬದಲಿಸಿ ಬರೆಯಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "1 × 2 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/kannada/10": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "II",
+    "text": "ಸೂಚನೆಯಂತೆ ಬರೆಯಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "III",
+    "text": "ಎರಡು – ಮೂರು ವಾಕ್ಯಗಳಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 2 = 4",
+    "total": 4
+   }
+  ],
+  "questions": 0,
+  "total": 10
+ },
+ "5/kannada/11": {
+  "sections": [
+   {
+    "no": "I",
+    "text": "ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "II",
+    "text": "",
+    "marks": "4 × 1 = 4",
+    "total": 4
+   },
+   {
+    "no": "III",
+    "text": "ಸೂಚನೆಯಂತೆ ಬರೆಯಿರಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   },
+   {
+    "no": "IV",
+    "text": "ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ",
+    "marks": "2 × 1 = 2",
+    "total": 2
+   }
+  ],
+  "questions": 1,
+  "total": 10
  }
 }

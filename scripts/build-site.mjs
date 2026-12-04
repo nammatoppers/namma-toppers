@@ -542,6 +542,7 @@ function utActions(c, k, sub, u, big) {
   return big ? `<div class="ut-actions subj-actions">${a.join('')}</div>` : `<div class="subj-actions">${a.join('')}</div>`;
 }
 
+const ulab = (u) => u.label || `Unit ${u.n}`;
 function chCard(c, k, sub, u, label) {
   const d = `data-class="${c}" data-exam="unit-${u.n}" data-subject="${k}"`;
   const key = u.ak || sub.keyAll;
@@ -550,7 +551,7 @@ function chCard(c, k, sub, u, label) {
   if (ok(key)) b.push(`<a class="ch-btn is-key" href="${esc(href(key))}"${ext(key)} data-res="answer-key" ${d}${u.ak ? '' : ' title="One answer key covers all units"'}>${ICON.key} Key</a>`);
   if (ok(u.oral)) b.push(`<a class="ch-btn" href="${esc(href(u.oral))}"${ext(u.oral)} data-res="oral" ${d}>${ICON.mic} Oral</a>`);
   [u.qp, key, u.oral].filter(ok).forEach((x) => pdfs.add(x.trim()));
-  return `<div class="ch-card"><div class="ch-top"><span class="ch-unit">${label || 'Unit ' + u.n}</span>${u.new ? '<span class="pill pill-new">New</span>' : ''}</div><a class="ch-title" href="${utUnitUrl(c, k, u.n)}">${esc(u.title)}</a>${u.titleKn ? `<div class="ch-kn">${esc(u.titleKn)}</div>` : ''}<div class="ch-acts">${b.join('')}</div></div>`;
+  return `<div class="ch-card"><div class="ch-top"><span class="ch-unit">${label || ulab(u)}</span>${u.new ? '<span class="pill pill-new">New</span>' : ''}</div><a class="ch-title" href="${utUnitUrl(c, k, u.n)}">${esc(u.title)}</a>${u.titleKn ? `<div class="ch-kn">${esc(u.titleKn)}</div>` : ''}<div class="ch-acts">${b.join('')}</div></div>`;
 }
 
 function utHero({ crumbs, badge, h1, sub, pills, extra = '' }) {
@@ -674,20 +675,20 @@ for (const c of utClasses) {
     sub.units.forEach((u, i) => {
       const prev = sub.units[i - 1], next = sub.units[i + 1];
       const body = utHero({
-        crumbs: [...crumbBase, [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)], [`Unit ${u.n}`]],
+        crumbs: [...crumbBase, [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)], [ulab(u)]],
         badge: u.n,
         h1: esc(u.title),
-        sub: `${u.titleKn ? esc(u.titleKn) + ' · ' : ''}Class ${c} ${esc(S)} unit test ${u.n} · 10-mark model question paper with answer key${u.oral ? ' and oral test' : ''}.`,
+        sub: `${u.titleKn ? esc(u.titleKn) + ' · ' : ''}Class ${c} ${esc(S)} unit test · ${esc(ulab(u))} · 10-mark model question paper with answer key${u.oral ? ' and oral test' : ''}.`,
         pills: [[`Class ${c}`, 'pill-teal'], [S, 'pill-teal'], ['10 marks'], [`${YEAR}`]].concat(u.new ? [['New', 'pill-new']] : []),
         extra: utActions(c, k, sub, u, true) + (!u.ak && sub.keyAll ? '<p class="key-note">The answer key PDF covers all units of this subject.</p>' : '')
       }) + `
     <div class="cp-body"><div class="wrap">
       ${patternHtml(c, k, u, S)}
       ${ok(u.qp) ? `<div class="pdf-inline-head"${UT_PAT[`${c}/${k}/${u.n}`] ? '' : ' style="margin-top:0"'}><h2>Model question paper</h2><p>Scroll to see the full paper. Use the buttons above to download or print.</p></div>
-      <div class="pdf-inline" data-pdf="${esc(u.qp.trim())}" data-title="Class ${c} ${esc(S)} unit test ${u.n}"><div class="pdf-inline-status">Loading paper…</div></div>` : ''}
+      <div class="pdf-inline" data-pdf="${esc(u.qp.trim())}" data-title="Class ${c} ${esc(S)} unit test, ${esc(ulab(u))}"><div class="pdf-inline-status">Loading paper…</div></div>` : ''}
       <div class="next-grid">
-        ${prev ? `<a class="next-card" href="${utUnitUrl(c, k, prev.n)}"><small>← Previous · Unit ${prev.n}</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
-        ${next ? `<a class="next-card is-next" href="${utUnitUrl(c, k, next.n)}"><small>Next · Unit ${next.n} →</small><strong>${esc(next.title)}</strong></a>` : ''}
+        ${prev ? `<a class="next-card" href="${utUnitUrl(c, k, prev.n)}"><small>← Previous · ${esc(ulab(prev))}</small><strong>${esc(prev.title)}</strong></a>` : '<span></span>'}
+        ${next ? `<a class="next-card is-next" href="${utUnitUrl(c, k, next.n)}"><small>Next · ${esc(ulab(next))} →</small><strong>${esc(next.title)}</strong></a>` : ''}
       </div>
       <div class="group-title" style="margin-top:32px">All Class ${c} ${esc(S)} unit tests</div>
       <div class="ch-links">${sub.units.map((x) => `<a href="${utUnitUrl(c, k, x.n)}"${x.n === u.n ? ' class="is-current" aria-current="page"' : ''}><b>${x.n}</b><span>${esc(x.title)}</span></a>`).join('')}</div>
@@ -695,12 +696,12 @@ for (const c of utClasses) {
       <div class="chip-row">${subs.filter((x) => x !== k).map((x) => `<a href="${utSubjUrl(c, x)}">${esc(subjName(x, UT[c][x]))} unit tests</a>`).join('')}<a href="/class-${c}/">Class ${c} FA and SA papers</a></div>
     </div></div>`;
       page(`bilingual/class-${c}/unit-test-model-question-papers/${k}/unit-${u.n}/index.html`,
-        `Class ${c} ${S} Unit Test ${u.n}: ${u.title} | Model Question Paper with Answer Key`,
-        `Free Class ${c} ${S} unit test ${u.n} model question paper for "${u.title}"${u.titleKn ? ` (${u.titleKn})` : ''} with answer key${u.oral ? ' and oral test' : ''}. 10 marks, Karnataka State Board bilingual, ${YEAR}.`,
+        `Class ${c} ${S} Unit Test${u.label ? ' (' + u.label + ')' : ' ' + u.n}: ${u.title} | Model Question Paper with Answer Key`,
+        `Free Class ${c} ${S} unit test (${ulab(u)}) model question paper for "${u.title}"${u.titleKn ? ` (${u.titleKn})` : ''} with answer key${u.oral ? ' and oral test' : ''}. 10 marks, Karnataka State Board bilingual, ${YEAR}.`,
         utUnitUrl(c, k, u.n),
-        breadcrumbLd([['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/'], [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)], [`Unit ${u.n}`, utUnitUrl(c, k, u.n)]]),
+        breadcrumbLd([['Home', '/'], ['Unit tests', '/unit-test-model-question-papers/'], [`Class ${c}`, utBase(c)], [S, utSubjUrl(c, k)], [ulab(u), utUnitUrl(c, k, u.n)]]),
         body, '\n  <script src="/assets/pdf-inline.js" defer></script>');
-      search.push({ t: `Class ${c} ${S} unit test ${u.n}: ${u.title}`, k: `${u.titleKn || ''} unit test chapter ${k} model question paper answer key`, u: utUnitUrl(c, k, u.n), g: 'Unit test', w: 1 });
+      search.push({ t: `Class ${c} ${S} unit test (${ulab(u)}): ${u.title}`, k: `${u.titleKn || ''} unit test chapter ${k} model question paper answer key`, u: utUnitUrl(c, k, u.n), g: 'Unit test', w: 1 });
     });
   }
 }

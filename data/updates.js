@@ -4,6 +4,13 @@
  */
 window.NAMMA_TOPPERS_UPDATES = [
   {
+    date: "2026-12-04",
+    title: "Class 5 unit tests are here",
+    text: "32 chapter-wise tests: Kannada (lessons, poems, supplementary), Maths (Ch 8–15), EVS (Ch 9–15) and English (Ch 5–10).",
+    href: "/bilingual/class-5/unit-test-model-question-papers/",
+    links: []
+  },
+  {
     date: "2026-12-03",
     title: "Class 4 unit tests are here",
     text: "Kannada (Ch 9–17), Maths (Ch 8–14), EVS (Ch 14–25) and English (Ch 7–12), each with a model answer key.",
